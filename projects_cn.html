@@ -138,6 +138,14 @@
         background-color: rgba(46, 204, 113, 0.1);
         color: #27ae60;
     }
+    .status-terminated {
+        background-color: rgba(128, 128, 128, 0.15);
+        color: #666666;
+    }
+    /* 终止项目的进度条显示为灰色 */
+    .project-card.terminated .progress-bar {
+        background: #999999;
+    }
     /* 确保project-card有相对定位 */
     .project-card {
         position: relative;
@@ -201,7 +209,7 @@
 
 <h3><span class="color-bar"></span>主持项目</h3>
 <div class="projects-grid">
-    <div class="project-card">
+    <div class="project-card terminated">
         <div class="project-content">
             <div class="project-title">山东省自然科学基金联合基金重点项目</div>
             <div class="project-subtitle">高性能大规模的多级互联PCIe交换网络关键技术研究</div>
@@ -218,6 +226,7 @@
                 <a target="_blank" rel="noopener" href="./papers/2026-论文-INTO.pdf"><i class="fas fa-file-pdf"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2026-论文-TNSM.pdf"><i class="fas fa-file-pdf"></i></a>
                 <a target="_blank" rel="noopener" href="https://std.samr.gov.cn/gb/search/gbDetailed?id=34960702501C3C1DE06397BE0A0AA1D6" class="pdf-link"><i class="fa-regular fa-file"></i></a>
+            </br>
             </div>
         </div>
     </div>
@@ -242,6 +251,7 @@
                 <a target="_blank" rel="noopener" href="./papers/2026-论文-IWCMC.pdf"><i class="fas fa-file-pdf"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2025-论文-INCAS.pdf"><i class="fas fa-file-pdf"></i></a>
                 <a target="_blank" rel="noopener" href="https://std.samr.gov.cn/gb/search/gbDetailed?id=34960702501C3C1DE06397BE0A0AA1D6" class="pdf-link"><i class="fa-regular fa-file"></i></a>
+                <a target="_blank" rel="noopener" href="papers/2026-INT.pdf" class="pdf-link"><i class="fa-regular fa-file"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2026-专利-一种基于位图的RDMA网络丢包检测方法和系统.pdf"><i class="fas fa-file-alt"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2026-专利-基于数字孪生的RoCEv2网络水线调优方法及系统.pdf"><i class="fas fa-file-alt"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2026-专利-一种基于可编程交换机的网络拥塞信号转换方法及系统.pdf"><i class="fas fa-file-alt"></i></a>
@@ -250,7 +260,7 @@
         </div>
     </div>
     <!-- 项目1：国家自然科学基金青年项目 -->
-    <div class="project-card">
+    <div class="project-card terminated">
         <div class="project-content">
             <div class="project-title">国家自然科学基金青年基金项目</div>
             <div class="project-subtitle">高速数据中心网络的缓存管控方法研究</div>
@@ -270,6 +280,7 @@
                 <a target="_blank" rel="noopener" href="./papers/2026-专利-基于数字孪生的RoCEv2网络水线调优方法及系统.pdf"><i class="fas fa-file-alt"></i></a>
                 <a target="_blank" rel="noopener" href="https://github.com/lzhtan/ByteTuning"><i class="fab fa-github"></i></a>
                 <a target="_blank" rel="noopener" href="https://github.com/lzhtan/Fluid-Model-for-DCQCN-ECN-PFC"><i class="fab fa-github"></i></a>
+                <a target="_blank" rel="noopener" href="papers/2026-INT.pdf" class="pdf-link"><i class="fa-regular fa-file"></i></a>
             </div>
         </div>
     </div>
@@ -335,7 +346,7 @@
     </div>
 
     <!-- 项目5：山东省自然科学基金青年基金 -->
-    <div class="project-card">
+    <div class="project-card terminated">
         <div class="project-content">
             <div class="project-title">山东省自然科学基金青年基金项目</div>
             <div class="project-subtitle">带内网络遥测任务编排算法研究</div>
@@ -356,6 +367,7 @@
                 <a target="_blank" rel="noopener" href="./papers/2025-论文-INCAS.pdf"><i class="fas fa-file-pdf"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2024-专利-CPUFPGA协同的网络遥测乱序重排方法及系统.pdf"><i class="fas fa-file-alt"></i></a>
                 <a target="_blank" rel="noopener" href="./papers/2025-专利-面向网络遥测重排的FPGA比较器资源分配方法及系统.pdf"><i class="fas fa-file-alt"></i></a>
+                <a target="_blank" rel="noopener" href="papers/2026-INT.pdf" class="pdf-link"><i class="fa-regular fa-file"></i></a>
             </div>
         </div>
     </div>
@@ -728,7 +740,12 @@
             let status = '';
             let statusClass = '';
 
-            if (elapsedMonths < 0) {
+            if (project.classList.contains('terminated')) {
+                status = '终止';
+                statusClass = 'status-terminated';
+                progress = Math.min(Math.max(Math.round((elapsedMonths / totalMonths) * 100), 0), 100);
+                project.classList.remove('ongoing');
+            } else if (elapsedMonths < 0) {
                 progress = 0;
                 status = '未开始';
                 statusClass = 'status-pending';

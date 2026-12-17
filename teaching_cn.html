@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lizhuang Tan / 谭立状</title>
+    <title>教学 | 谭立状</title>
+    <meta name="description" content="谭立状的教学课程、研究生与本科生指导情况。">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
@@ -22,6 +23,90 @@
           text-decoration: none;
         }
         
+        .album {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(30%, 1fr)); /* 自适应列数 */
+            gap: 10px; /* 卡片之间的间距 */
+            font-size: 0.95em;
+        }
+        .photo-item {
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border: 1px solid #eaeaea;
+            border-radius: 8px;
+            overflow: hidden; /* 防止内容溢出 */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        
+        .photo-header {
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            background: #fff;
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        .photo-header img {
+            width: 90px; /* 头像大小 */
+            height: 120px; /* 固定高度，防止拉伸 */
+            object-fit: cover;
+            border-radius: 6px;
+            margin-right: 15px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .photo-header .name {
+            font-weight: 500;
+            color: #9b0d31;
+            font-size: 1em;
+        }
+
+
+        .info {
+            flex: 1; /* 使文本信息部分占据剩余空间 */
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+        }
+        
+        .info p {
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .board-card {
+            background: #fff;
+            border: 1px solid #eaeaea;
+            border-radius: 8px;
+            padding: 1px 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        .board-title {
+            font-weight: bold;
+            color: #9b0d31;
+            margin-bottom: 5px;
+        }
+        .board-detail {
+            color: #000000;
+        }
+
+        @media (max-width: 1200px) {
+            .album {
+                grid-template-columns: repeat(auto-fill, minmax(90%, 1fr));
+            }
+        }
+
+        /* 手机屏幕适配 */
+        @media (max-width: 768px) {
+            .album {
+                grid-template-columns: 1fr; /* 手机屏幕一行一个 */
+            }
+        }
+
         /* 回到顶部按钮样式 */
         #back-to-top {
             position: fixed;
@@ -48,6 +133,87 @@
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
         }
         
+        /* 右侧浏览进度（宽屏显示） */
+        .side-progress {
+            display: none;
+            position: fixed;
+            left: auto;
+            right: max(20px, calc(50% - 752px));
+            top: 50%;
+            transform: translateY(-50%);
+            box-sizing: border-box;
+            width: 88px;
+            padding-left: 4px;
+            max-height: calc(100vh - 160px);
+            overflow-y: auto;
+            z-index: 50;
+            font-size: 11px;
+            line-height: 1.35;
+            scrollbar-width: thin;
+        }
+        @media (min-width: 1440px) {
+            .side-progress {
+                display: block;
+            }
+        }
+        .side-progress-rail {
+            position: absolute;
+            left: 6px;
+            top: 4px;
+            bottom: 4px;
+            width: 2px;
+            background: #f2f2f2;
+            border-radius: 1px;
+            overflow: hidden;
+        }
+        .side-progress-fill {
+            width: 100%;
+            height: 0;
+            background: #d4d4d4;
+            transition: height 0.15s linear;
+        }
+        .side-progress-list {
+            position: relative;
+            margin: 0;
+            padding: 0 0 0 16px;
+            list-style: none;
+        }
+        .side-progress-list li {
+            position: relative;
+            margin: 0 0 9px;
+        }
+        .side-progress-list li:last-child {
+            margin-bottom: 0;
+        }
+        .side-progress-list a {
+            display: block;
+            color: #b8b8b8;
+            text-decoration: none;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: color 0.2s ease;
+        }
+        .side-progress-list a::before {
+            content: '';
+            position: absolute;
+            left: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #e6e6e6;
+            transition: all 0.2s ease;
+        }
+        .side-progress-list a:hover {
+            color: #8f8f8f;
+        }
+        .side-progress-list li.active a {
+            color: #000000;
+            font-weight: 700;
+        }
+
         /* 添加平滑滚动效果 */
         html {
             scroll-behavior: smooth;
@@ -63,6 +229,10 @@
             }
         }
     </style>
+    <link rel="canonical" href="https://tanlizhuang.cn/teaching_cn.html">
+    <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/teaching.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/teaching_cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/teaching.html">
 </head>
 <body>
   <header>
@@ -71,16 +241,18 @@
         <a href="index_cn.html">主页</a>
               <a href="teaching_cn.html" class="active">教学</a>
               <a href="projects_cn.html">科研</a>
-              <a href="papers_cn.html">成果</a>
-              <a href="group_cn.html">团队</a>
-        <a href="service_cn.html">服务</a>
-        <a href="data_cn.html">数据</a>
         <a href="photos_cn.html">相册</a>
         <a href="index.html" style="font-size: 2em;">
             <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
         </a>
     </nav>
 </header>
+
+    <aside class="side-progress" id="side-progress" aria-label="页面浏览进度">
+        <div class="side-progress-rail"><div class="side-progress-fill"></div></div>
+        <ul class="side-progress-list"></ul>
+    </aside>
+
     <div class="container">
       <h3><span class="color-bar"></span>研究生教学</h3>
       <h3><span class="color-bar"></span>本科生教学</h3>
@@ -213,8 +385,77 @@
             </div>
         
         
-    </div>
+        <div id="group">
+        <h3><span class="color-bar"></span>指导研究生</h3>
+        <div class="album">
+            <div class="photo-item">
+                <div class="photo-header">
+                    <img src="img/ruichao.png" alt="张瑞超" />
+                    <div class="name"><a style="color: #9b0d31;">张瑞超</a></br><span style="color: black; font-weight: normal;">2025级</span></div>
+                </div>
+                <div class="info">
+                    <p><b>研究方向:</b> 语义通信
+                    <br/><b>成果发表:</b> JICN, APNOMS'26, IWCMC'26, 专利*1
+                    <br/><b>实习实践:</b> 暂无
+                    <br/><b>备注:</b> 指导的第四个研究生，2026年6月前我们一起工作</p>
+                </div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-header">
+                    <img src="img/chufuming.png" alt="褚夫明" />
+                    <div class="name"><a href="https://blog.csdn.net/qq_72505850" style="color: #9b0d31;">褚夫明</a></br><span style="color: black; font-weight: normal;">2025级</span></div>
+                </div>
+                <div class="info">
+                    <p><b>研究方向:</b> RDMA
+                    <br/><b>成果发表:</b> APNOMS'26, 专利*4
+                    <br/><b>实习实践:</b> 暂无
+                    <br/><b>备注:</b> 指导的第三个研究生，2026年6月前我们一起工作</p>
+                </div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-header">
+                    <img src="img/zhangyonghao.png" alt="张永毫" />
+                    <div class="name"><span style="color: #9b0d31;">张永毫</span></br><span style="color: black; font-weight: normal;">2025级</span></div>
+                </div>
+                <div class="info">
+                    <p><b>研究方向:</b> 带内网络遥测
+                    <br/><b>成果发表:</b> CSR, APNOMS'26
+                    <br/><b>实习实践:</b> 暂无
+                    <br/><b>备注:</b> 指导的第二个研究生，2026年6月前我们一起工作</p>
+                </div>
+            </div>
+            <div class="photo-item">
+                <div class="photo-header">
+                    <img src="img/xindong.jpg" alt="董鑫" />
+                    <div class="name"><span style="color: #9b0d31;">董鑫</span></br><span style="color: black; font-weight: normal;">2024级</span></div>
+                </div>
+                <div class="info">
+                    <p><b>研究方向:</b> 虚拟网络, FPGA网络虚拟化, QUIC
+                    <br/><b>成果发表:</b> FGCS, IJNM, APNOMS'25, ICCCN'25, 专利*6
+                    <br/><b>实习实践:</b> 浪潮, POSTECH
+                    <br/><b>备注:</b> 指导的第一个研究生, 2025年获国家奖学金，2026年6月前我们一起工作</p>
+                </div>
+            </div>
+        </div>
 
+        
+        <h3><span class="color-bar"></span>指导本科生</h3>
+        <div class="album">
+            <div class="photo-item">
+                <div class="photo-header">
+                    <img src="img/sui.png" alt="隋宗瑞" />
+                    <div class="name"><a style="color: #9b0d31;">隋宗瑞</a></br><span style="color: black; font-weight: normal;">2021级</span></div>
+                </div>
+                <div class="info">
+                    <p><b>研究方向:</b> FPGA网络虚拟化
+                    <br/><b>成果发表:</b> APNOMS'25, CoNEXT'25 Workshop, 专利*1
+                    <br/><b>实习实践:</b> 浪潮
+                    <br/><b>备注:</b> 本科实习生</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
 
     <footer>
       <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
@@ -245,6 +486,78 @@
             behavior: "smooth"
         });
     });
+</script>
+
+<script>
+    // 右侧浏览进度：按页面各分区标题生成条目，并高亮当前所在分区
+    (function () {
+        const aside = document.getElementById('side-progress');
+        if (!aside) return;
+
+        const list = aside.querySelector('.side-progress-list');
+        const fill = aside.querySelector('.side-progress-fill');
+        const heads = Array.from(document.querySelectorAll('.container h3'))
+            .filter(h => !h.querySelector('a'));
+
+        if (!heads.length) return;
+
+        heads.forEach((h, i) => {
+            if (!h.id) h.id = 'sec-' + i;
+            h.style.scrollMarginTop = '24px';
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = '#' + h.id;
+            a.title = h.textContent.trim();
+            a.textContent = a.title;
+            li.appendChild(a);
+            list.appendChild(li);
+        });
+
+        const items = Array.from(list.children);
+        let ticking = false;
+
+        function update() {
+            ticking = false;
+
+            const threshold = 140;
+            const doc = document.documentElement;
+            const max = doc.scrollHeight - window.innerHeight;
+            const atBottom = max > 0 && window.scrollY >= max - 2;
+            let active = 0;
+            heads.forEach((h, i) => {
+                if (h.getBoundingClientRect().top <= threshold) active = i;
+            });
+            if (atBottom) active = heads.length - 1;
+
+            items.forEach((li, i) => {
+                const isActive = i === active;
+                li.classList.toggle('active', isActive);
+                const link = li.querySelector('a');
+                if (isActive) {
+                    link.setAttribute('aria-current', 'location');
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+            });
+
+            const progress = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
+            fill.style.height = (progress * 100).toFixed(2) + '%';
+        }
+
+        function onScroll() {
+            if (ticking) return;
+            ticking = true;
+            window.requestAnimationFrame(update);
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onScroll);
+        window.addEventListener('load', onScroll);
+        if ('ResizeObserver' in window) {
+            new ResizeObserver(onScroll).observe(document.body);
+        }
+        update();
+    })();
 </script>
 </body>
 </html>

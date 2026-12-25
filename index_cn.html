@@ -153,9 +153,6 @@
             text-align: justify;
 
         }
-        .icon-container :hover{
-            color: #aaa;
-        }
         .profile a {
             color: #000000;
             text-decoration: none;
@@ -180,31 +177,22 @@
             min-width: 0;
         }
 
+        @media screen and (min-width: 1301px) {
+            .profile.profile-compact .information {
+                align-self: flex-end;
+            }
+        }
+
         .profile.profile-compact h2 {
             font-size: 1.15em;
             font-weight: 600;
-            margin: 0 0 8px;
+            line-height: 1.4;
+            margin: 0 0 22px;
         }
 
-        .profile.profile-compact .profile-email {
-            margin: 0 0 12px;
-        }
-
-        .profile.profile-compact .profile-email a {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: #64748b;
-            font-size: 0.95em;
-        }
-
-        .profile.profile-compact .profile-email a:hover {
-            color: #9b0d31;
-        }
-
-        .profile.profile-compact .profile-email i {
-            color: #9b0d31;
-            margin-right: 0;
+        .profile.profile-compact .profile-name-en {
+            font-weight: 400;
+            font-size: 0.85em;
         }
 
         .profile.profile-compact .icon-container {
@@ -232,6 +220,37 @@
             color: #9b0d31;
         }
 
+        .profile.profile-compact .icon-container .profile-tooltip {
+            position: relative;
+        }
+
+        .profile.profile-compact .icon-container .profile-tooltip::after {
+            content: attr(data-tooltip);
+            position: absolute;
+            left: 50%;
+            bottom: calc(100% + 8px);
+            transform: translate(-50%, 4px);
+            padding: 6px 10px;
+            border-radius: 4px;
+            background: #333;
+            color: #fff;
+            font-size: 12px;
+            line-height: 1.4;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+            z-index: 20;
+        }
+
+        .profile.profile-compact .icon-container .profile-tooltip:hover::after,
+        .profile.profile-compact .icon-container .profile-tooltip:focus-visible::after {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, 0);
+        }
+
         .profile.profile-compact .icon-container i {
             margin-right: 0;
             font-size: 0.95em;
@@ -239,6 +258,28 @@
 
         .profile.profile-compact .icon-container a[role="button"] {
             cursor: pointer;
+        }
+
+        /* 桌面端个人信息卡片右下角的书法装饰 */
+        .profile.profile-compact .profile-calligraphy {
+            position: absolute;
+            right: 12px;
+            bottom: 8px;
+            width: 56px;
+            height: 120px;
+            margin: 0;
+            border-radius: 0;
+            box-shadow: none;
+            object-fit: contain;
+            opacity: 0.35;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media screen and (max-width: 1300px) {
+            .profile.profile-compact .profile-calligraphy {
+                display: none;
+            }
         }
 
         @media screen and (max-width: 1300px) {
@@ -604,11 +645,9 @@
         <div class="profile profile-compact">
             <img id="tan" src="./img/tan.jpg" alt="Lizhuang Tan">
             <div class="information">
-                <h2>谭立状 (Lizhuang Tan)</h2>
-                <p class="profile-email">
-                    <a href="mailto:johnney_tan@126.com"><i class="fas fa-envelope"></i>johnney_tan@126.com</a>
-                </p>
+                <h2>谭立状<br><span class="profile-name-en">Lizhuang Tan</span></h2>
                 <div class="icon-container">
+                    <a href="mailto:johnney_tan@126.com" class="profile-tooltip" data-tooltip="johnney_tan@126.com" aria-label="邮箱"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
                     <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fa-brands fa-google"></i></a>
                     <a href="https://github.com/lzhtan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.cnblogs.com/lzhtan/" target="_blank" rel="noopener noreferrer" aria-label="博客"><i class="fa-solid fa-square-rss"></i></a>
@@ -617,13 +656,14 @@
                     <a href="javascript:void(0)" onclick="openModal()" role="button" aria-label="微信"><i class="fab fa-weixin"></i></a>
                 </div>
             </div>
+            <img class="profile-calligraphy" src="img/calligraphy/flower-youth-cropped.webp" alt="花有重开日，人无再少年" decoding="async">
         </div>
         <div class="about">
           <h3><span class="color-bar"></span>工作及教育经历</h3>
           <p>
           2026年10月至今，我在比特智路公司工作，在<a href="https://luolayong.github.io" target="_blank" rel="noopener">罗腊咏</a>博士领导下从事高性能网络研发工作。
-          2022年7月至2026年6月，我在山东省计算中心（国家超级计算济南中心）工作，从事超算互联网/山东算网相关研究工作。
-          2024年10月至2025年9月，我在浦项科技大学<a href="http://dpnm.postech.ac.kr/~jwkhong/" target="_blank" rel="noopener">洪源基（James Won-Ki Hong）</a>教授实验室访问学习，从事网络智能平面研究工作。2021年4月至2022年6月，我在字节跳动公司高速网络团队担任研发实习生，在<a href="https://scholar.google.com/citations?user=8gJcbqYAAAAJ&hl=zh-CN" target="_blank" rel="noopener">江卓</a>博士指导下从事RDMA/RoCE研发工作。<br />
+          2022年7月至2026年6月，我在齐鲁工业大学（山东省科学院）山东省计算中心（国家超级计算济南中心）工作，从事超算互联网/山东算网相关研究工作。
+          2024年10月至2025年9月，我在浦项科技大学<a href="http://dpnm.postech.ac.kr/~jwkhong/" target="_blank" rel="noopener">洪源基（James Won-Ki Hong）</a>教授的分布式处理及网络管理实验室访问学习，从事网络智能平面研究工作。2021年4月至2022年6月，我在字节跳动公司高速网络团队担任研发实习生，在<a href="https://scholar.google.com/citations?user=8gJcbqYAAAAJ&hl=zh-CN" target="_blank" rel="noopener">江卓</a>博士指导下从事RDMA/RoCE研发工作。<br />
           2022年6月，我从北京交通大学电子信息工程学院移动专用网络国家工程研究中心（原下一代互联网互联设备国家工程实验室）在<a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">苏伟</a>教授指导下获得信息与通信工程专业工学博士学位。2019年，我通过国家统一法律职业资格考试。2017年6月，我从山东师范大学获得通信工程专业工学学士学位，同时获得法学学士学位。<br />
           <h3><span class="color-bar"></span>研究概况</h3>
           <p>我的研究方向是<a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener">高速网络测量、测试与管控</a>，主要技术对象包括<a href="https://www.bilibili.com/video/BV1mh411k7rS" target="_blank" rel="noopener">软件定义网络</a>和<a href="https://space.bilibili.com/522278407/channel/collectiondetail?sid=2788892" target="_blank" rel="noopener">数据（智算）中心网络</a>：<br /></p>

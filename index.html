@@ -24,6 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/index.html">
     <link rel="stylesheet" href="css/menu.css" type="text/css">
     <link rel="stylesheet" href="css/layout.css" type="text/css">
+    <script defer src="https://static.pathclue.com/client.js" data-site="bpEn89zgSApCwxTL8Fie" data-errors="true"></script>
 </head>
 <body class="en-site index-en">
     <nav class="top-nav" aria-label="Utility navigation">
@@ -67,8 +68,8 @@
                     <a href="https://www.cnblogs.com/lzhtan/" target="_blank" rel="noopener noreferrer" aria-label="Blog"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
                     <a href="https://www.linkedin.com/in/lizhuang-tan-436663336" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
                     <a href="https://space.bilibili.com/7346870" target="_blank" rel="noopener noreferrer" aria-label="Bilibili"><i class="fab fa-bilibili" aria-hidden="true"></i></a>
-                    <a href="javascript:void(0)" onclick="openModal()" role="button" aria-label="WeChat"><i class="fab fa-weixin" aria-hidden="true"></i></a>
                     <a href="https://orcid.org/0000-0001-6826-4596" target="_blank" rel="noopener noreferrer" aria-label="ORCID"><i class="fab fa-orcid" aria-hidden="true"></i></a>
+                    <a href="javascript:void(0)" onclick="openModal()" role="button" aria-label="WeChat"><i class="fab fa-weixin" aria-hidden="true"></i></a>
                 </div>
             </div>
             <img class="profile-calligraphy" src="img/calligraphy/flower-youth-cropped.webp" alt="Flowers bloom again, but youth never returns" decoding="async">
@@ -337,10 +338,6 @@
     </main>
 
     <footer>
-        <div style="text-align: center; margin-bottom: 10px;">
-            <a href="http://www.freevisitorcounters.com">Counter</a>
-
-        </div>
         <p class="ai-credit">This website was built with the assistance of AI models including ChatGPT, Claude, Step, and Qwen.</p>
         <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
     </footer>
@@ -413,22 +410,6 @@
                 link.href = url;
                 document.head.appendChild(link);
             });
-        });
-    </script>
-<!-- Visitor counters are loaded after the page is interactive. -->
-    <script>
-        window.addEventListener('load', function () {
-            var sources = ['https://www.freevisitorcounters.com/auth.php?id=85e25c6db57126e15e18748c81b345f063d28241', 'https://www.freevisitorcounters.com/en/home/counter/1612739/t/2'];
-            var loadCounters = function () {
-                sources.forEach(function (src) {
-                    var script = document.createElement('script');
-                    script.async = true;
-                    script.src = src;
-                    document.body.appendChild(script);
-                });
-            };
-            if ('requestIdleCallback' in window) requestIdleCallback(loadCounters, { timeout: 3000 });
-            else setTimeout(loadCounters, 1200);
         });
     </script>
 

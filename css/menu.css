@@ -114,6 +114,7 @@ html[lang="zh-CN"] header nav {
 header nav > a,
 .en-site .primary-nav > a,
 html[lang="zh-CN"] header nav > a {
+    position: relative;
     display: inline-flex;
     align-items: center;
     height: 24px;
@@ -141,6 +142,20 @@ header nav > a.active,
 html[lang="zh-CN"] header nav > a.active {
     color: #9b0d31;
     font-weight: 700;
+}
+
+header nav > a.active::after,
+.en-site .primary-nav > a.active::after,
+html[lang="zh-CN"] header nav > a.active::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    width: 24px;
+    height: 3px;
+    border-radius: 2px;
+    background: #9b0d31;
+    transform: translateX(-50%);
 }
 
 header nav > a.language-switch,
@@ -197,6 +212,14 @@ html[lang="zh-CN"] .language-icon {
     .en-site .language-switch,
     html[lang="zh-CN"] header nav > a[style*="font-size"] {
         margin: 0 4px !important;
+    }
+
+    header nav > a.active::after,
+    .en-site .primary-nav > a.active::after,
+    html[lang="zh-CN"] header nav > a.active::after {
+        bottom: 0;
+        left: 50%;
+        width: 19.2px;
     }
 
     .top-nav,

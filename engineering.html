@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering systems, prototypes, open-source software, hardware infrastructure and standards by Lizhuang Tan.">
+    <meta name="keywords" content="Lizhuang Tan, engineering, SDNIE, IntDB, ByteTuning, OpenQUIC, FPGA, RDMA">
+    <meta name="author" content="Lizhuang Tan">
+    <link rel="icon" href="img/logo.ico" type="image/x-icon">
+    <title>Lizhuang Tan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
+    <link rel="stylesheet" href="css/jemdoc.css" type="text/css">
+    <link rel="stylesheet" href="css/site-en.css" type="text/css">
+    <link rel="stylesheet" href="css/engineering.css" type="text/css">
+    <link rel="canonical" href="https://tanlizhuang.cn/engineering.html">
+    <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/engineering.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/engineering_cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/engineering.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+</head>
+<body class="en-site">
+    <nav class="top-nav" aria-label="Utility navigation">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">Schedule</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">Links</a>
+        </div>
+    </nav>
+    <header>
+        <h1><a href="index.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">Lizhuang Tan (谭立状)</span></span></a></h1>
+        <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="teaching.html">Teaching</a>
+            <a href="research.html">Research</a>
+            <a href="engineering.html" class="active" aria-current="page">Engineering</a>
+            <a href="photos.html">Photos</a>
+            <a href="engineering_cn.html" class="language-switch" aria-label="切换到中文" title="切换到中文">
+                <img src="img/language-solid.svg" alt="中文" class="language-icon">
+            </a>
+        </nav>
+    </header>
+
+    <aside class="side-progress" id="side-progress" aria-label="Page sections">
+        <div class="side-progress-rail"><div class="side-progress-fill"></div></div>
+        <ul class="side-progress-list"></ul>
+    </aside>
+
+    <main class="container" data-progress-section>
+        <section aria-labelledby="daily-projects-heading">
+            <h3 id="daily-projects-heading"><span class="color-bar"></span>Small Projects in Daily Development</h3>
+            <div class="engineering-grid">
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+
+                        <h3>SDNIE: Software-Defined Network Impairment Emulator</h3>
+
+                    </div>
+                    <p>A programmable-switch-based network impairment emulator with intent-driven configuration, serial/parallel impairment composition and CPU–Tofino co-design.</p>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-database" aria-hidden="true"></i></span>
+
+                        <h3>IntDB: Spatiotemporal Database for In-band Network Telemetry</h3>
+
+                    </div>
+                    <p>A spatiotemporal database designed for in-band network telemetry storage and querying, with open-source implementation and demonstrated query efficiency.</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/Intdb" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                        <a href="https://www.bilibili.com/video/BV1PpT2zzELD/" target="_blank" rel="noopener"><i class="fas fa-video"></i>Demo</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-sliders-h" aria-hidden="true"></i></span>
+
+                        <h3>ByteTuning: Automated Watermark Tuning for RoCEv2</h3>
+
+                    </div>
+                    <p>An end-to-end RoCEv2 performance tuning system across switches and NICs, using port coverage minimization, data aggregation and configuration-language translation.</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/ByteTuning" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-cubes" aria-hidden="true"></i></span>
+
+                        <h3>OpenQUIC: Modular QUIC Development Prototype</h3>
+
+                    </div>
+                    <p>An open-source modular QUIC prototype with standardized congestion control, flow control and cryptographic components for extensible transport research.</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/OpenQUIC" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-right-left" aria-hidden="true"></i></span>
+
+                        <h3>PCM-QUIC: Proactive Connection Migration</h3>
+
+                    </div>
+                    <p>A QUIC connection migration mechanism that decouples connection management from network handovers and uses multi-armed bandit-based link quality evaluation.</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/PCM_for_QUIC" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                        <a href="https://www.bilibili.com/video/BV1eaRhY9E4R/" target="_blank" rel="noopener"><i class="fas fa-video"></i>Demo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer><p class="ai-credit">This website was built with the assistance of AI models including ChatGPT, Claude, Step, and Qwen.</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p></footer>
+    <a href="#" id="back-to-top" title="Back to Top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+    <script src="js/site-en.js"></script>
+</body>
+</html>

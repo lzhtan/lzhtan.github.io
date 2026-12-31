@@ -71,18 +71,58 @@ h3 {
 	align-items: center; /* 垂直居中对齐 */
 	gap: 8px; /* 图标和文字之间的间距 */
 }
+/* 全站顶部工具栏：日程、OKR、链接 */
+.top-nav {
+	position: relative;
+	z-index: 60;
+	width: 100%;
+	min-height: 24px;
+	background: #fafafa;
+	border-bottom: 1px solid #f0f0f0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.top-nav-content {
+	width: 100%;
+	max-width: 1220px;
+	padding: 0 20px;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 2px;
+}
+
+.top-nav a {
+	padding: 3px 10px;
+	border-radius: 4px;
+	color: #333;
+	font-size: 13px;
+	font-weight: 500;
+	text-decoration: none;
+	transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.top-nav a:hover,
+.top-nav a:focus-visible {
+	color: #9b0d31;
+	background: rgba(0, 0, 0, 0.05);
+}
+
 header {
 	max-width: 1200px;
 	display: flex;
 	margin: 0 auto;
 	justify-content: space-between;
 	align-items: center;
-	padding: 20px 0;
+	padding: 10px 0;
 }
 
-/* 只有中文主页的header减少上边距 */
+/* 中英文主页使用相同的页头顶部距离 */
 body.index-cn header {
-	margin-top: -30px;
+	margin-top: 0;
 }
 
 /* 移动端取消header的-30px设置 */
@@ -91,10 +131,10 @@ body.index-cn header {
 		margin-top: 0 !important;
 	}
 	
-	/* 确保移动端header有合适的上边距 */
+	/* 确保移动端header保持紧凑 */
 	body.index-cn header {
 		margin-top: 0;
-		padding-top: 20px;
+		padding-top: 8px;
 	}
 }
 .name-color {
@@ -105,6 +145,8 @@ body.index-cn header {
 header h1 .site-name-text {
 	position: relative;
 	display: inline-block;
+	line-height: 1.4;
+	padding-bottom: 0.08em;
 	overflow: hidden;
 }
 
@@ -162,8 +204,9 @@ h1 a{
 .language-icon {
 	align-items: center;
 	display: flex;
-	padding: 20px 0;
-    width: 30px; /* 或其他您需要的大小 */
+	padding: 0;
+    width: 24px;
+    height: 24px;
 }
 nav {
 	display: flex;
@@ -207,6 +250,30 @@ footer {
 	nav a {
 		margin: 1px 0;
 	}
+
+	/* 中文站窄屏：隐藏页头照片与姓名，主菜单横向置顶 */
+	html[lang="zh-CN"] header {
+		margin-top: 0;
+		padding: 8px 16px 4px;
+		flex-direction: column;
+		align-items: center;
+		gap: 0;
+	}
+	html[lang="zh-CN"] header h1 {
+		display: none;
+	}
+	html[lang="zh-CN"] header nav {
+		order: 1;
+		width: 100%;
+		margin: 0;
+		flex-direction: row;
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+	html[lang="zh-CN"] header nav a {
+		margin: 0 4px;
+	}
+
 	.profile img{
 		display: none;
 	}

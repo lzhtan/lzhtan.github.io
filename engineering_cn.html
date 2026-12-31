@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="谭立状在高速网络、软件定义网络、数据中心网络和超算互联网方向的工程系统、原型、开源软件、硬件设施与标准。">
+    <meta name="keywords" content="谭立状, 工程, SDNIE, IntDB, ByteTuning, OpenQUIC, FPGA, RDMA">
+    <meta name="author" content="Lizhuang Tan">
+    <link rel="icon" href="img/logo.ico" type="image/x-icon">
+    <title>谭立状</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
+    <link rel="stylesheet" href="css/jemdoc.css" type="text/css">
+    <link rel="stylesheet" href="css/engineering.css" type="text/css">
+    <link rel="canonical" href="https://tanlizhuang.cn/engineering_cn.html">
+    <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/engineering.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/engineering_cn.html">
+    <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/engineering.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+</head>
+<body>
+    <nav class="top-nav" aria-label="顶部导航">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">日程</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">链接</a>
+        </div>
+    </nav>
+    <header>
+        <h1><a href="index_cn.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">谭立状 (Lizhuang Tan)</span></span></a></h1>
+        <nav>
+            <a href="index_cn.html">主页</a>
+            <a href="teaching_cn.html">教学</a>
+            <a href="research_cn.html">科研</a>
+            <a href="engineering_cn.html" class="active">工程</a>
+            <a href="photos_cn.html">相册</a>
+            <a href="engineering.html" style="font-size: 2em;">
+                <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
+            </a>
+        </nav>
+    </header>
+
+    <aside class="side-progress" id="side-progress" aria-label="页面浏览进度">
+        <div class="side-progress-rail"><div class="side-progress-fill"></div></div>
+        <ul class="side-progress-list"></ul>
+    </aside>
+
+    <div class="container" data-progress-section>
+        <section aria-labelledby="daily-projects-heading">
+            <h3 id="daily-projects-heading"><span class="color-bar"></span>日常开发的小项目</h3>
+            <div class="engineering-grid">
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+
+                        <h3>SDNIE：软件定义网络损伤仪</h3>
+
+                    </div>
+                    <p>基于可编程交换机实现网络损伤模拟，支持意图驱动的损伤配置、串并行损伤功能组合以及 CPU–Tofino 协同的细粒度损伤实现。</p>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-database" aria-hidden="true"></i></span>
+
+                        <h3>IntDB：带内网络遥测时空数据库</h3>
+
+                    </div>
+                    <p>面向带内网络遥测存储与查询的时空数据库，相较于 InfluxDB，查询效率占优。</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/Intdb" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                        <a href="https://www.bilibili.com/video/BV1PpT2zzELD/" target="_blank" rel="noopener"><i class="fas fa-video"></i>视频</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-sliders-h" aria-hidden="true"></i></span>
+
+                        <h3>ByteTuning：RoCEv2 网络水线自动调优</h3>
+
+                    </div>
+                    <p>面向交换机与网卡的全链路 RoCEv2 性能调优系统，通过最小化端口覆盖集、数据聚合和配置语言转译降低搜索空间并提升调优效率。（仅开源脱敏后的核心算法部分）</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/ByteTuning" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-cubes" aria-hidden="true"></i></span>
+
+                        <h3>OpenQUIC：模块化 QUIC 协议开发原型</h3>
+
+                    </div>
+                    <p>开源的模块化 QUIC 协议原型，对拥塞控制、流量控制和加解密组件进行标准化，提高协议可扩展性与兼容性。</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/OpenQUIC" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                    </div>
+                </article>
+
+                <article class="engineering-card">
+                    <div class="engineering-card-header">
+
+                        <span class="engineering-card-icon"><i class="fas fa-right-left" aria-hidden="true"></i></span>
+
+                        <h3>PCM-QUIC：主动连接迁移</h3>
+
+                    </div>
+                    <p>将 QUIC 连接管理与网络切换分离，并基于多臂老虎机评估链路质量，通过冗余接入和自适应迁移提升传输可靠性与性能。</p>
+                    <div class="engineering-links">
+                        <a href="https://github.com/lzhtan/PCM_for_QUIC" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                        <a href="https://www.bilibili.com/video/BV1eaRhY9E4R/" target="_blank" rel="noopener"><i class="fas fa-video"></i>视频</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <footer><p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p></footer>
+    <a href="#" id="back-to-top" title="回到顶部" aria-label="回到顶部"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+    <script src="js/site-en.js"></script>
+</body>
+</html>

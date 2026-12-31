@@ -8,16 +8,17 @@
     <meta name="author" content="Lizhuang Tan"/>
     
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
-    <title>快捷链接 | 谭立状</title>
+    <title>谭立状</title>
     
     <!-- 字体 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    
+
     <style>
         html {
             overflow-x: hidden;
@@ -30,7 +31,7 @@
             background: linear-gradient(135deg, #f6f9fc 0%, #e9ecef 100%);
             min-height: 100vh;
             background-attachment: fixed;
-            line-height: 1.4;
+            line-height: normal;
             overflow-x: hidden;
         }
 
@@ -346,6 +347,8 @@
 
         .github-auth-button {
             right: 15px;
+            background: #28a745;
+            box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
         }
 
         .management-mode-toggle {
@@ -359,8 +362,8 @@
         }
 
         .github-auth-button:hover {
-            background: #7a0a26;
-            box-shadow: 0 6px 16px rgba(155, 13, 49, 0.4);
+            background: #218838;
+            box-shadow: 0 6px 16px rgba(40, 167, 69, 0.4);
         }
 
         .management-mode-toggle:hover {
@@ -986,8 +989,17 @@
 
     </style>
     <link rel="canonical" href="https://tanlizhuang.cn/link.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
 <body>
+    <nav class="top-nav" aria-label="顶部导航">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">日程</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">链接</a>
+        </div>
+    </nav>
     <!-- 关闭按钮 -->
     <button class="close-button" onclick="returnToHomepage()" title="返回主页">
         <i class="fas fa-times"></i>
@@ -3006,5 +3018,9 @@
             });
         });
     </script>
+    <footer>
+        <p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
+    </footer>
 </body>
 </html>

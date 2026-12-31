@@ -7,18 +7,20 @@
     <meta name="keywords" content="Lizhuang Tan, 谭立状, 齐鲁工业大学, 国家超级计算济南中心, 山东省计算中心, 济南超算"/>
     <meta name="author" content="Lizhuang Tan"/>
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
-    <title>Photos | Lizhuang Tan</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <title>Lizhuang Tan</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
     <style>
         #album {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* 列宽最小200px，自适应填充 */
             gap: 10px; /* 图片间隔 */
-            padding: 10px; /* 相册内边距 */
+            padding: 0 0 10px; /* 与科研、工程页面左对齐 */
         }
         #album .photo-item {
             background: #fff;
@@ -114,375 +116,427 @@
     <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/photos.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/photos_cn.html">
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/photos.html">
+    <link rel="stylesheet" href="css/site-en.css" type="text/css">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
-<body>
+<body class="en-site">
+    <nav class="top-nav" aria-label="Utility navigation">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">Schedule</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">Links</a>
+        </div>
+    </nav>
     <header>
         <h1><a href="index.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">Lizhuang Tan (谭立状)</span></span></a></h1>
-        <nav>
+        <nav class="primary-nav" aria-label="Primary navigation">
             <a href="index.html">Home</a>
-            <a href="cv.html">CV</a>
             <a href="teaching.html">Teaching</a>
-            <a href="papers.html">Publication</a>
-            <a href="patents.html">Patent</a>
-            <a href="standard.html">Standard</a>
-            <a href="group.html">Group</a>
-            <a href="service.html">Service</a>
-            <a href="data.html">Data</a>
-            <a href="photos.html" class="active">Photo</a>
-            <a href="conference.html">Conference</a>
-            <a href="index_cn.html">
-                <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
+            <a href="research.html">Research</a>
+            <a href="engineering.html">Engineering</a>
+            <a href="photos.html" class="active" aria-current="page">Photos</a>
+            <a href="photos_cn.html" class="language-switch" aria-label="切换到中文" title="切换到中文">
+                <img src="img/language-solid.svg" alt="中文" class="language-icon">
             </a>
         </nav>
     </header>
+
+    <aside class="side-progress" id="side-progress" aria-label="Photo year navigation">
+        <div class="side-progress-rail"><div class="side-progress-fill"></div></div>
+        <ul class="side-progress-list"></ul>
+    </aside>
+
     <div class="container">
-        <!-- 添加筛选按钮区域 -->
-        <div class="filter-buttons">
-            <button data-year="all">All</button>
-        </div>
-        
         <div id="album">
             <div class="photo-item">
-                <img src="photos/20260605.jpg" alt="Jun. 2026, Ruichao Zhang got IWCMC Best Paper Award" />
+                <a class="photo-full" href="photos/20260605.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260605.jpg" alt="Jun. 2026, Ruichao Zhang got IWCMC Best Paper Award"></a>
                 <p>Jun. 2026, Ruichao got IWCMC Best Paper Award</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260604.jpg" alt="Jun. 2026, Report by Zhang Ruihao" />
-                <p>Jun. 2026, Report by Ruihao</p>
+                <a class="photo-full" href="photos/20260604.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260604.jpg" alt="Jun. 2026, Report by Zhang Ruichao"></a>
+                <p>Jun. 2026, Report by Ruichao</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260602.jpg" alt="Jun. 2026, IWCMC Conference" />
+                <a class="photo-full" href="photos/20260602.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260602.jpg" alt="Jun. 2026, IWCMC Conference"></a>
                 <p>Jun. 2026, IWCMC Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260603.jpg" alt="Jun. 2026, Republic of Korea Temporary Government" />
+                <a class="photo-full" href="photos/20260603.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260603.jpg" alt="Jun. 2026, Republic of Korea Temporary Government"></a>
                 <p>Jun. 2026, Republic of Korea Temporary Government</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260503.jpg" alt="May 2026, Dezhou River" />
+                <a class="photo-full" href="photos/20260503.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260503.jpg" alt="May 2026, Dezhou River"></a>
                 <p>May 2026, Dezhou River</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260416.jpg" alt="Apr. 2026, Beijing Cloud-Network Conference" />
+                <a class="photo-full" href="photos/20260416.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260416.jpg" alt="Apr. 2026, Beijing Cloud-Network Conference"></a>
                 <p>Apr. 2026, Beijing Cloud-Network Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260403.jpg" alt="Apr. 2026, Weifang Development Conference" />
+                <a class="photo-full" href="photos/20260403.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260403.jpg" alt="Apr. 2026, Weifang Development Conference"></a>
                 <p>Apr. 2026, Weifang Development Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260331.jpg" alt="Mar. 2026, Huanghe Lou" />
+                <a class="photo-full" href="photos/20260331.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260331.jpg" alt="Mar. 2026, Huanghe Lou"></a>
                 <p>Mar. 2026, Huanghe Lou</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20260101.jpg" alt="Jan. 2026, New Year's Day" />
+                <a class="photo-full" href="photos/20260101.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20260101.jpg" alt="Jan. 2026, New Year's Day"></a>
                 <p>Jan. 2026, New Year's Day</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20251219.jpg" alt="Dec. 2025, Symposium of Young Scientists from Korea and China" />
+                <a class="photo-full" href="photos/20251219.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20251219.jpg" alt="Dec. 2025, Symposium of Young Scientists from Korea and China"></a>
                 <p>Dec. 2025, Symposium of Young Scientists from Korea and China</p>
             </div>
             <div class="photo-item">
-            <img src="photos/20251123.jpg" alt="2025年09月，宁波" />
+            <a class="photo-full" href="photos/20251123.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20251123.jpg" alt="2025年09月，宁波"></a>
                 <p>Nov. 2025, Information Communication Frontier Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20251122.jpg" alt="2025年09月，宁波" />
+                <a class="photo-full" href="photos/20251122.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20251122.jpg" alt="2025年09月，宁波"></a>
                 <p>Nov. 2025, Information Communication Frontier Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20251010.jpg" alt="Sep. 2025, DPNM LAB Dinner Party" />
+                <a class="photo-full" href="photos/20251010.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20251010.jpg" alt="Sep. 2025, DPNM LAB Dinner Party"></a>
                 <p>Sep. 2025, DPNM LAB Dinner Party</p>
             </div>
             <div class="photo-item">    
-                <img src="photos/20250927.jpg" alt="Sep. 2025, POSVILLE Dormitory" />
+                <a class="photo-full" href="photos/20250927.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250927.jpg" alt="Sep. 2025, POSVILLE Dormitory"></a>
                 <p>Sep. 2025, POSVILLE Dormitory</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20250820.jpg" alt="Aug. 2025, Seminar" />
+                <a class="photo-full" href="photos/20250820.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250820.jpg" alt="Aug. 2025, Seminar"></a>
                 <p>Aug. 2025, Seminar</p>
             </div>
             <div class="photo-item">
-            <img src="photos/20250815.jpg" alt="Aug. 2025, Pohang" />
+            <a class="photo-full" href="photos/20250815.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250815.jpg" alt="Aug. 2025, Pohang"></a>
                 <p>Aug. 2025, Pohang</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20250724.jpg" alt="Aug. 2025, Pohang" />
+                <a class="photo-full" href="photos/20250724.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250724.jpg" alt="Aug. 2025, Pohang"></a>
                 <p>Aug. 2025, POSTECH</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20250723.jpg" alt="July 2025, SEOUL Tower" />
+                <a class="photo-full" href="photos/20250723.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250723.jpg" alt="July 2025, SEOUL Tower"></a>
                 <p>July 2025, SEOUL Tower</p>
             </div>
             <div class="photo-item">
-            <img src="photos/20250722.jpg" alt="July 2025, SEOUL" />
+            <a class="photo-full" href="photos/20250722.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20250722.jpg" alt="July 2025, SEOUL"></a>
                 <p>July 2025, Bukchon Hanok Village</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20250403.jpeg" alt="Apr. 2025, POSTECH Tour" />
+                <a class="photo-full" href="photos/20250403.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20250403.jpg" alt="Apr. 2025, POSTECH Tour"></a>
                 <p>Apr. 2025, Pohang Tour with Prof. Hong</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241103.jpg" alt="Nov. 2024, Group Photo" />
+                <a class="photo-full" href="photos/20241103.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20241103.jpg" alt="Nov. 2024, Group Photo"></a>
                 <p>Nov. 2024, Group Photo
                     <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1xoS1YKEjq/"><i class="fas fa-video"></i></a></p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241102.jpg" alt="Nov. 2024, Group Photo of DPNM Lab" />
+                <a class="photo-full" href="photos/20241102.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20241102.jpg" alt="Nov. 2024, Group Photo of DPNM Lab"></a>
                 <p>Nov. 2024, Pohang Tour</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241027.jpg" alt="Oct. 2024, Pohang Tour with Prof. Hong (내연산 & 보경사)" />
+                <a class="photo-full" href="photos/20241027.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20241027.jpg" alt="Oct. 2024, Pohang Tour with Prof. Hong (내연산 & 보경사)"></a>
                 <p>Oct. 2024, Pohang Tour (내연산 & 보경사)
                 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1zW1TYzEDC/"><i class="fas fa-video"></i></a></p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241014.jpeg" alt="Oct. 2024, Pohang Tour with Prof. Hong" />
+                <a class="photo-full" href="photos/20241014.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20241014.jpg" alt="Oct. 2024, Pohang Tour with Prof. Hong"></a>
                 <p>Oct. 2024, Pohang Tour
                     <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1qJ2rYPEw6/"><i class="fas fa-video"></i></a></p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241007.jpg" alt="Oct. 2024, DPNM Lab Dinner in POSTECH" />
+                <a class="photo-full" href="photos/20241007.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20241007.jpg" alt="Oct. 2024, DPNM Lab Dinner in POSTECH"></a>
                 <p>Oct. 2024, DPNM Lab Dinner in POSTECH</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20241001.jpg" alt="Oct. 2024, Building in POSTECH" />
+                <a class="photo-full" href="photos/20241001.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20241001.jpg" alt="Oct. 2024, Building in POSTECH"></a>
                 <p>Oct. 2024, Building in POSTECH</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20240805.jpg" alt="Aug. 2024, Teaching Training Session" />
+                <a class="photo-full" href="photos/20240805.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20240805.jpg" alt="Aug. 2024, Teaching Training Session"></a>
                 <p>Aug. 2024, Teaching Training Session</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20240604.jpg" alt="Jun. 2024, The Launch Meeting of Promoting Domestic Computing Power" />
+                <a class="photo-full" href="photos/20240604.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20240604.jpg" alt="Jun. 2024, The Launch Meeting of Promoting Domestic Computing Power"></a>
                 <p>Jun. 2024, The Launch Meeting of Promoting Domestic Computing Power</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20240511.jpeg" alt="May 2024, Taishan Science and Technology Forum" />
+                <a class="photo-full" href="photos/20240511.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20240511.jpg" alt="May 2024, Taishan Science and Technology Forum"></a>
                 <p>May 2024, Taishan Science and Technology Forum</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20240501.jpg" alt="May 2024, Visit Bytedance" />
+                <a class="photo-full" href="photos/20240501.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20240501.jpg" alt="May 2024, Visit Bytedance"></a>
                 <p>May 2024, Visit Bytedance</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20231120.jpeg" alt="Nov. 2023, DCN Seminar" />
+                <a class="photo-full" href="photos/20231120.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20231120.jpg" alt="Nov. 2023, DCN Seminar"></a>
                 <p>Nov. 2023, DCN Seminar</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230820.jpeg" alt="Aug. 2023, NaNA Conference" />
+                <a class="photo-full" href="photos/20230820.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230820.jpg" alt="Aug. 2023, NaNA Conference"></a>
                 <p>Aug. 2023, NaNA Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230819.jpeg" alt="Aug. 2023, NaNA Conference" />
+                <a class="photo-full" href="photos/20230819.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230819.jpg" alt="Aug. 2023, NaNA Conference"></a>
                 <p>Aug. 2023, NaNA Conference</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230725.jpeg" alt="Jul. 2023, Software-defined Network Damager is Ready" />
+                <a class="photo-full" href="photos/20230725.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230725.jpg" alt="Jul. 2023, Software-defined Network Damager is Ready"></a>
                 <p>Jul. 2023, Software-defined Network Damager is Ready</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230702.jpeg" alt="Jul. 2023, Guangyue Tower in Liaocheng" />
+                <a class="photo-full" href="photos/20230702.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230702.jpg" alt="Jul. 2023, Guangyue Tower in Liaocheng"></a>
                 <p>Jul. 2023, Guangyue Tower in Liaocheng</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230626.jpg" alt="Jun. 2023, Lama Temple(Yonghe Palace) in Beijing" />
+                <a class="photo-full" href="photos/20230626.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230626.jpg" alt="Jun. 2023, Lama Temple(Yonghe Palace) in Beijing"></a>
                 <p>Jun. 2023, Lama Temple(Yonghe Palace) in Beijing</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230624.jpg" alt="Jun. 2023, The USSR Red Army Martyrs Monument in Harbin" />
+                <a class="photo-full" href="photos/20230624.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230624.jpg" alt="Jun. 2023, The USSR Red Army Martyrs Monument in Harbin"></a>
                 <p>Июнь 2023, Памятник павшим солдатам Красной Армии<br/>Jun. 2023, The USSR Red Army Martyrs Monument in Harbin</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230623.jpg" alt="Jun. 2023, Unit 731 Evidence Site in Harbin" />
+                <a class="photo-full" href="photos/20230623.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230623.jpg" alt="Jun. 2023, Unit 731 Evidence Site in Harbin"></a>
                 <p>Jun. 2023, Unit 731 Evidence Site in Harbin</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230519.jpg" alt="May 2023, Fangtze Eurotown in Weifang" />
+                <a class="photo-full" href="photos/20230519.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230519.jpg" alt="May 2023, Fangtze Eurotown in Weifang"></a>
                 <p>May 2023, Fangtze Eurotown in Weifang</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230508.jpg" alt="May 2023, My Cat" />
+                <a class="photo-full" href="photos/20230508.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230508.jpg" alt="May 2023, My Cat"></a>
                 <p>May 2023, My Cat</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230413.jpg" alt="Apr. 2023, CCSA Standard Conf." />
+                <a class="photo-full" href="photos/20230413.jpg" target="_blank" rel="noopener"><img src="photos/thumbs/20230413.jpg" alt="Apr. 2023, CCSA Standard Conf."></a>
                 <p>Apr. 2023, CCSA Standard Conf.</p>
             </div>
             <div class="photo-item">
-                <img src="photos/20230411-1.jpeg" alt="Apr. 2023, Chaotianmen in Chongqing" />
+                <a class="photo-full" href="photos/20230411-1.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230411-1.jpg" alt="Apr. 2023, Chaotianmen in Chongqing"></a>
                 <p>Apr. 2023, Chaotianmen in Chongqing
                     <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1XM411576L/"><i class="fas fa-video"></i></a></p>
             </div>
             <div class="photo-item">
-              <img src="photos/20230411.jpeg" alt="Apr. 2023, Chaotianmen in Chongqing" />
+              <a class="photo-full" href="photos/20230411.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230411.jpg" alt="Apr. 2023, Chaotianmen in Chongqing"></a>
               <p>Apr. 2023, Chaotianmen in Chongqing</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20230410.jpeg" alt="Apr. 2023, Yangtze River in Chongqing" />
+              <a class="photo-full" href="photos/20230410.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230410.jpg" alt="Apr. 2023, Yangtze River in Chongqing"></a>
               <p>Apr. 2023, Yangtze River in Chongqing</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20230330.jpeg" alt="Mar. 2023, Wuhan Yangtze River Bridge" />
+              <a class="photo-full" href="photos/20230330.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230330.jpg" alt="Mar. 2023, Wuhan Yangtze River Bridge"></a>
               <p>Mar. 2023, Wuhan Yangtze River Bridge</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20230330-1.jpeg" alt="Mar. 2023, Qingchuan Pavilion in Wuhan" />
+              <a class="photo-full" href="photos/20230330-1.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230330-1.jpg" alt="Mar. 2023, Qingchuan Pavilion in Wuhan"></a>
               <p>Mar. 2023, Qingchuan Pavilion in Wuhan</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20230329.jpeg" alt="Mar. 2023, Yangtze River in Wuhan" />
+              <a class="photo-full" href="photos/20230329.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230329.jpg" alt="Mar. 2023, Yangtze River in Wuhan"></a>
               <p>Mar. 2023, Yangtze River in Wuhan</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20230226.jpeg" alt="Feb. 2023, Xiaomaidao in Qingdao" />
+              <a class="photo-full" href="photos/20230226.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20230226.jpg" alt="Feb. 2023, Xiaomaidao in Qingdao"></a>
               <p>Feb. 2023, Xiaomaidao in Qingdao</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221117.jpeg" alt="Nov. 2022, Qingtong Mountain in Jinan" />
+              <a class="photo-full" href="photos/20221117.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221117.jpg" alt="Nov. 2022, Qingtong Mountain in Jinan"></a>
               <p>Nov. 2022, Qingtong Mountain in Jinan</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221113.jpeg" alt="Nov. 2022, Group Photo" />
+              <a class="photo-full" href="photos/20221113.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221113.jpg" alt="Nov. 2022, Group Photo"></a>
               <p>Nov. 2022, Group Photo</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221103.jpeg" alt="Nov. 2022, APSARA Conference" />
+              <a class="photo-full" href="photos/20221103.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221103.jpg" alt="Nov. 2022, APSARA Conference"></a>
               <p>Nov. 2022, APSARA Conference</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221101.jpeg" alt="Nov. 2022, Lingyin Temple in Hangzhou" />
+              <a class="photo-full" href="photos/20221101.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221101.jpg" alt="Nov. 2022, Lingyin Temple in Hangzhou"></a>
               <p>Nov. 2022, Lingyin Temple in Hangzhou
                 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1Se411G75c/"><i class="fas fa-video"></i></a></p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221007.jpeg" alt="Oct. 2022, Daming Lake in Ji'nan" />
+              <a class="photo-full" href="photos/20221007.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221007.jpg" alt="Oct. 2022, Daming Lake in Ji'nan"></a>
               <p>Oct. 2022, Daming Lake in Ji'nan</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20221004.jpeg" alt="Oct. 2022, My senior high school" />
+              <a class="photo-full" href="photos/20221004.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20221004.jpg" alt="Oct. 2022, My senior high school"></a>
               <p>Oct. 2022, My senior high school</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20220926.jpeg" alt="Sep. 2022, Beijing-Hangzhou Canal in Sinvsi" />
+              <a class="photo-full" href="photos/20220926.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20220926.jpg" alt="Sep. 2022, Beijing-Hangzhou Canal in Sinvsi"></a>
               <p>Sep. 2022, Beijing-Hangzhou Canal in Sinvsi</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20220731.jpeg" alt="Jul. 2022, China Computing Conference" />
+              <a class="photo-full" href="photos/20220731.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20220731.jpg" alt="Jul. 2022, China Computing Conference"></a>
               <p>Jul. 2022, China Computing Conference</p>
           </div>
           <div class="photo-item">
-              <img src="photos/20220628.jpeg" alt="Jun. 2022, Graduation from ByteDance" />
+              <a class="photo-full" href="photos/20220628.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20220628.jpg" alt="Jun. 2022, Graduation from ByteDance"></a>
               <p>Jun. 2022, Graduation from ByteDance
                 <a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1t94y1173n/"><i class="fas fa-video"></i></a></p>
           </div>
           <div class="photo-item">
-              <img src="photos/20220605.jpeg" alt="Jun. 2022, Graduation from BJTU" />
+              <a class="photo-full" href="photos/20220605.jpeg" target="_blank" rel="noopener"><img src="photos/thumbs/20220605.jpg" alt="Jun. 2022, Graduation from BJTU"></a>
               <p>Jun. 2022, Graduation from BJTU</p>
           </div>
         
         </div>
     </div>
     <footer>
+        <p class="ai-credit">This website was built with the assistance of AI models including ChatGPT, Claude, Step, and Qwen.</p>
         <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
     </footer>
     <!-- Back to top button -->
     <a href="#" id="back-to-top" title="Back to Top">
         <i class="fas fa-arrow-up"></i>
     </a>
+
+    <script src="js/site-en.js"></script>
     <script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const photos = document.querySelectorAll('.photo-item');
-        const filterButtons = document.querySelector('.filter-buttons');
-        
-        // 获取当前年份
-        const currentYear = new Date().getFullYear();
-        
-        // 获取所有照片中的年份并去重
-        const years = new Set();
-        photos.forEach(photo => {
-            const photoTitle = photo.querySelector('p').textContent;
-            // 修改正则表达式以匹配英文格式的年份 (如 "Nov. 2024" 或 "2024")
-            const yearMatch = photoTitle.match(/\b(20\d{2})\b/);
-            if (yearMatch) {
-                years.add(yearMatch[1]);
-            }
-        });
-        
-        // 将年份数组排序（降序）
-        const sortedYears = Array.from(years).sort((a, b) => b - a);
-        
-        // 找出当前年份或最近的年份
-        let defaultYear = currentYear.toString();
-        if (!sortedYears.includes(defaultYear)) {
-            defaultYear = sortedYears[0]; // 如果没有当前年份，使用最新年份
-        }
-        
-        // 初始化：只显示默认年份的照片
-        photos.forEach(photo => {
-            const photoTitle = photo.querySelector('p').textContent;
-            const yearMatch = photoTitle.match(/\b(20\d{2})\b/);
-            if (yearMatch && yearMatch[1] !== defaultYear) {
-                photo.style.display = 'none';
-                // 为其他年份的照片添加懒加载
-                const img = photo.querySelector('img');
-                if (img && !img.hasAttribute('loading')) {
-                    img.setAttribute('loading', 'lazy');
-                }
-            }
-        });
-        
-        // 为每个年份创建筛选按钮，默认年份设为active
-        sortedYears.forEach(year => {
-            const button = document.createElement('button');
-            button.setAttribute('data-year', year);
-            button.textContent = year;
-            if (year === defaultYear) {
-                button.classList.add('active');
-            }
-            filterButtons.appendChild(button);
-        });
-        
-        // 添加筛选功能
-        const buttons = document.querySelectorAll('.filter-buttons button');
-        buttons.forEach(button => {
-            button.addEventListener('click', function() {
-                buttons.forEach(btn => btn.classList.remove('active'));
-                this.classList.add('active');
-                
-                const year = this.getAttribute('data-year');
-                
-                photos.forEach(photo => {
-                    const photoTitle = photo.querySelector('p').textContent;
-                    if (year === 'all' || photoTitle.includes(year)) {
-                        photo.style.display = 'block';
-                    } else {
-                        photo.style.display = 'none';
-                    }
-                });
+        document.addEventListener('DOMContentLoaded', function () {
+            const album = document.getElementById('album');
+            const photos = Array.from(album.querySelectorAll('.photo-item'));
+            const groups = new Map();
+
+            photos.forEach(function (photo) {
+                const text = photo.querySelector('p')?.textContent || photo.querySelector('img')?.alt || '';
+                const year = text.match(/\b(20\d{2})\b/)?.[1] || 'other';
+                if (!groups.has(year)) groups.set(year, []);
+                groups.get(year).push(photo);
             });
-        });
-    });
 
-    // Back to top button
-    window.onscroll = function() {
-        var backToTopBtn = document.getElementById("back-to-top");
-        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-            backToTopBtn.style.display = "block";
-        } else {
-            backToTopBtn.style.display = "none";
-        }
-    };
+            const sortedGroups = Array.from(groups.entries()).sort(function (a, b) {
+                if (a[0] === 'other') return 1;
+                if (b[0] === 'other') return -1;
+                return Number(b[0]) - Number(a[0]);
+            });
 
-    // Click event for back to top button
-    document.getElementById("back-to-top").addEventListener("click", function(e) {
-        e.preventDefault();
-        // Smooth scroll to top
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
+            const fragment = document.createDocumentFragment();
+            sortedGroups.forEach(function (entry) {
+                const year = entry[0];
+                const section = document.createElement('section');
+                section.className = 'photo-year';
+                section.id = 'year-' + year;
+                section.dataset.year = year;
+
+                const heading = document.createElement('h3');
+                const bar = document.createElement('span');
+                bar.className = 'color-bar';
+                bar.setAttribute('aria-hidden', 'true');
+                heading.append(bar, document.createTextNode(year === 'other' ? 'Other' : year));
+
+                const grid = document.createElement('div');
+                grid.className = 'photo-year-grid';
+                entry[1].forEach(function (photo) { grid.appendChild(photo); });
+                section.append(heading, grid);
+                fragment.appendChild(section);
+            });
+            album.replaceChildren(fragment);
+            album.classList.add('is-grouped');
+
+            const allPhotos = Array.from(album.querySelectorAll('.photo-item'));
+            const eagerCount = 9;
+            allPhotos.forEach(function (photo, index) {
+                const img = photo.querySelector('img');
+                if (!img) return;
+                img.decoding = 'async';
+                if (index < eagerCount) {
+                    img.loading = 'eager';
+                } else {
+                    img.loading = 'lazy';
+                    photo.classList.add('lazy-photo');
+                }
+            });
+
+            const deferred = allPhotos.slice(eagerCount);
+            if ('IntersectionObserver' in window) {
+                const preloadObserver = new IntersectionObserver(function (entries, observer) {
+                    entries.forEach(function (entry) {
+                        if (!entry.isIntersecting) return;
+                        const img = entry.target.querySelector('img');
+                        if (img) img.loading = 'eager';
+                        observer.unobserve(entry.target);
+                    });
+                }, { rootMargin: '1200px 0px' });
+
+                const revealObserver = new IntersectionObserver(function (entries, observer) {
+                    entries.forEach(function (entry) {
+                        if (!entry.isIntersecting) return;
+                        const photo = entry.target;
+                        const img = photo.querySelector('img');
+                        const reveal = function () { photo.classList.add('is-visible'); };
+                        if (img && !img.complete) {
+                            img.addEventListener('load', reveal, { once: true });
+                            img.addEventListener('error', reveal, { once: true });
+                        } else {
+                            reveal();
+                        }
+                        observer.unobserve(photo);
+                    });
+                }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+
+                deferred.forEach(function (photo) {
+                    preloadObserver.observe(photo);
+                    revealObserver.observe(photo);
+                });
+            } else {
+                deferred.forEach(function (photo) { photo.classList.add('is-visible'); });
+            }
+
+            const aside = document.getElementById('side-progress');
+            const list = aside?.querySelector('.side-progress-list');
+            const fill = aside?.querySelector('.side-progress-fill');
+            const sections = Array.from(album.querySelectorAll('.photo-year'));
+            if (!list || !fill || !sections.length) return;
+
+            sections.forEach(function (section) {
+                const item = document.createElement('li');
+                const link = document.createElement('a');
+                link.href = '#' + section.id;
+                link.textContent = section.querySelector('h3').textContent;
+                item.appendChild(link);
+                list.appendChild(item);
+            });
+
+            const items = Array.from(list.children);
+            let ticking = false;
+            function update() {
+                ticking = false;
+                const max = document.documentElement.scrollHeight - window.innerHeight;
+                let active = 0;
+                sections.forEach(function (section, index) {
+                    if (section.getBoundingClientRect().top <= 140) active = index;
+                });
+                if (max > 0 && window.scrollY >= max - 2) active = sections.length - 1;
+                items.forEach(function (item, index) {
+                    const isActive = index === active;
+                    item.classList.toggle('active', isActive);
+                    const link = item.querySelector('a');
+                    if (isActive) link.setAttribute('aria-current', 'location');
+                    else link.removeAttribute('aria-current');
+                });
+                const ratio = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
+                fill.style.height = (ratio * 100).toFixed(2) + '%';
+            }
+            function onScroll() {
+                if (ticking) return;
+                ticking = true;
+                window.requestAnimationFrame(update);
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            window.addEventListener('resize', onScroll);
+            window.addEventListener('load', onScroll);
+            if ('ResizeObserver' in window) new ResizeObserver(onScroll).observe(document.body);
+            update();
         });
-    });
     </script>
 </body>
 </html>

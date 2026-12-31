@@ -3,149 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teaching | Lizhuang Tan</title>
+    <title>Lizhuang Tan</title>
     <meta name="description" content="Courses and student supervision by Lizhuang Tan in computer networking and related fields.">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
-    <style>
-        .course-description {
-            background: #fff;
-            border: 1px solid #eaeaea;
-            border-radius: 8px;
-            padding: 10px 15px;
-            margin-bottom: 8px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-            font-size: 0.95em;
-        }
-        .course-description a {
-          color: #9b0d31;
-          text-decoration: none;
-        }
-        
-        /* Back to top button */
-        #back-to-top {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            display: none;
-            background-color: #9b0d31;
-            color: white;
-            width: 40px;
-            height: 40px;
-            text-align: center;
-            line-height: 40px;
-            border-radius: 50%;
-            z-index: 99;
-            opacity: 0.8;
-            transition: all 0.3s ease;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-        }
-        
-        #back-to-top:hover {
-            background-color: #7b0925;
-            opacity: 1;
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-        }
-        
-        /* Smooth scrolling */
-        html {
-            scroll-behavior: smooth;
-        }
-        @media screen and (max-width: 768px) {
-            #back-to-top {
-                bottom: 15px;
-                right: 15px;
-                width: 35px;
-                height: 35px;
-                line-height: 35px;
-                font-size: 0.9em;
-            }
-        }
-    </style>
+
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
+    <link rel="stylesheet" href="css/jemdoc.css" type="text/css">
+    <link rel="stylesheet" href="css/site-en.css" type="text/css">
     <link rel="canonical" href="https://tanlizhuang.cn/teaching.html">
     <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/teaching.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/teaching_cn.html">
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/teaching.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
-<body>
-  <header>
-    <h1><a href="index.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">Lizhuang Tan (谭立状)</span></span></a></h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cv.html">CV</a>
-        <a href="teaching.html" class="active">Teaching</a>
-        <a href="papers.html">Publication</a>
-        <a href="patents.html">Patent</a>
-        <a href="standard.html">Standard</a>
-        <a href="group.html">Group</a>
-        <a href="service.html">Service</a>
-        <a href="data.html">Data</a>
-        <a href="photos.html">Photo</a>
-        <a href="conference.html">Conference</a>
-        <a href="index_cn.html" style="font-size: 2em;">
-            <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
-        </a>
+<body class="en-site">
+    <nav class="top-nav" aria-label="Utility navigation">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">Schedule</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">Links</a>
+        </div>
     </nav>
-</header>
-    <div class="container">
-            <div class="course-description">
-                <p><b>《Advanced Computer Networking》</b><br/>
-                Spring 2026，Gwangju Institute of Science and Technology, Korea<br/>
-                <a href="./files/2026-报告-光州.pdf">Report</a>
-              </p>
-            </div>
-            <div class="course-description">
-                <p><b>Web Development</b><br/>
-                Spring 2024, Qilu University of Technology<br/>
-                </p>
-            </div>
-            <div class="course-description">
-              <p><b>Computer Networks</b><br/>
-               Autumn 2023, Qilu University of Technology<br/>
-               <a href="./files/计算机网络-2023秋季学期/计算机网络-课程安排.pdf">Schedule</a>
-               </p>
-            </div>
+    <header>
+        <h1><a href="index.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">Lizhuang Tan (谭立状)</span></span></a></h1>
+        <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="teaching.html" class="active" aria-current="page">Teaching</a>
+            <a href="research.html">Research</a>
+            <a href="engineering.html">Engineering</a>
+            <a href="photos.html">Photos</a>
+            <a href="teaching_cn.html" class="language-switch" aria-label="切换到中文" title="切换到中文">
+                <img src="img/language-solid.svg" alt="中文" class="language-icon">
+            </a>
+        </nav>
+    </header>
 
-            <div class="course-description">
-               <p><b>Special Research on the Future Internet</b><br/>
-                Spring 2019, Beijing Jiaotong University<br/>
-                <a href="./files/《未来互联网综合专题研究》实验指南.pdf">Courseware</a>
-              </p>
+    <aside class="side-progress" id="side-progress" aria-label="Page sections">
+        <div class="side-progress-rail"><div class="side-progress-fill"></div></div>
+        <ul class="side-progress-list"></ul>
+    </aside>
+
+    <main class="container" data-progress-section>
+        <section aria-labelledby="graduate-teaching-heading">
+            <h3 id="graduate-teaching-heading"><span class="color-bar"></span>Graduate Teaching</h3>
+            <article class="course-description">
+                <p><b>Advanced Computer Networking</b><br>
+                Spring 2026, 2 lectures, Gwangju Institute of Science and Technology, Korea<br>
+                <a href="./files/2026-报告-光州.pdf">Lecture report</a></p>
+            </article>
+        </section>
+
+        <section aria-labelledby="undergraduate-teaching-heading">
+            <h3 id="undergraduate-teaching-heading"><span class="color-bar"></span>Undergraduate Teaching</h3>
+            <article class="course-description">
+                <p><b>Web Development (Web Development Basics)</b><br>
+                Spring 2024, 32 lectures, Qilu University of Technology</p>
+            </article>
+
+            <article class="course-description">
+                <p><b>Computer Networks</b><br>
+                Autumn 2023, 64 lectures, Qilu University of Technology<br>
+                <a href="./files/计算机网络-2023秋季学期/计算机网络-课程安排.pdf">Course schedule</a></p>
+                <p><b>Theory:</b></p>
+                <table>
+                    <tr><th>Overview</th><td><a href="./files/计算机网络-2023秋季学期/第一节-概述.pdf">Lecture 1: Overview</a></td></tr>
+                    <tr><th>Architecture</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第二节-网络概念与发展.pdf">Lecture 2: Network Concepts and Development</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第三节-网络性能度量.pdf">Lecture 3: Network Performance Metrics</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第四节-网络体系结构.pdf">Lecture 4: Network Architecture</a>
+                    </td></tr>
+                    <tr><th>Physical Layer</th><td><a href="./files/计算机网络-2023秋季学期/第五节-物理层传输媒体和数通基础知识.pdf">Lecture 5: Physical-Layer Transmission Media and Basic Data Communications Knowledge</a></td></tr>
+                    <tr><th>Data Link Layer</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第六节-数据链路层三个基本问题和PPP协议.pdf">Lecture 6: Three Basic Data Link Layer Issues and the PPP Protocol</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第七节-数据链路层以太网和高速以太网.pdf">Lecture 7: Ethernet and High-Speed Ethernet</a>
+                    </td></tr>
+                    <tr><th>Network Layer</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第八节-网络层概念及IP格式.pdf">Lecture 8: Network Layer Concepts and IP Packet Format</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第九节-ARP、ICMP和分组转发过程.pdf">Lecture 9: ARP, ICMP and Packet Forwarding</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十节-路由选择协议.pdf">Lecture 10: Routing Protocols</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十一节-多播、VPN、NAT、MPLS和SDN.pdf">Lecture 11: Multicast, VPN, NAT, MPLS and SDN</a>
+                    </td></tr>
+                    <tr><th colspan="2"><a href="./files/计算机网络-2023秋季学期/第十二节-期中总结.pdf">Midterm Review</a></th></tr>
+                    <tr><th>Transport Layer</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第十三节-运输层概述及UDP.pdf">Lecture 13: Transport Layer Overview and UDP</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十四节-面向连接若干基本概念.pdf">Lecture 14: Basic Concepts of Connection-Oriented Communication</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十五节-可靠传输与流量控制.pdf">Lecture 15: Reliable Transport and Flow Control</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十六节-拥塞控制与连接管理.pdf">Lecture 16: Congestion Control and Connection Management</a>
+                    </td></tr>
+                    <tr><th>Application Layer</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第十七节-DNS、FTP、TELNET、WWW、HTTP.pdf">Lecture 17: DNS, FTP, TELNET, WWW and HTTP</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第十八节-EMAIL、DHCP、SNMP、Socket、P2P.pdf">Lecture 18: Email, DHCP, SNMP, Socket and P2P</a>
+                    </td></tr>
+                    <tr><th>Network Security</th><td>
+                        <a href="./files/计算机网络-2023秋季学期/第十九节-网络安全问题概述、两类密码体制、鉴别.pdf">Lecture 19: Network Security Overview, Cryptographic Systems and Authentication</a><br>
+                        <a href="./files/计算机网络-2023秋季学期/第二十节-密钥分配、安全协议、防火墙与入侵检测.pdf">Lecture 20: Key Distribution, Security Protocols, Firewalls and Intrusion Detection</a>
+                    </td></tr>
+                    <tr><th>Internet Audio and Video Services</th><td><a href="./files/计算机网络-2023秋季学期/第二十一节-互联网音视频服务.pdf">Lecture 21: Internet Audio and Video Services</a></td></tr>
+                    <tr><th>Wireless and Mobile Networks</th><td><a href="./files/计算机网络-2023秋季学期/第二十二节-无线局域网WLAN、蜂窝移动通信和移动IP.pdf">Lecture 22: WLAN, Cellular Mobile Communications and Mobile IP</a></td></tr>
+                    <tr><th colspan="2"><a href="./files/计算机网络-2023秋季学期/第二十三节-期末总结.pdf">Final Review</a></th></tr>
+                </table>
+                <p><b>Laboratory:</b><br>
+                [<a href="./files/计算机网络-2023秋季学期/《计算机网络》实验指南.pdf">Laboratory Guide</a>]<br>
+                [<a href="https://www.packettracernetwork.com">Simulation Software</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验1-思科仿真器及交换机基本配置实验.doc">Lab 1: Cisco Simulator and Basic Switch Configuration</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验2-交换机配置及VLAN路由配置实验.doc">Lab 2: Switch Configuration and VLAN Routing</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验3-路由器静态路由及RIP动态路由配置实验.doc">Lab 3: Static Routing and RIP Dynamic Routing</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验4-路由器OSPF动态路由配置实验.doc">Lab 4: OSPF Dynamic Routing</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验5-标准IP访问控制列表配置实验.doc">Lab 5: Standard IP Access Control Lists</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验6-网络地址转换NAT配置实验.doc">Lab 6: Network Address Translation</a>]<br>
+                [<a href="./files/计算机网络-2023秋季学期/实验7-应用层及传输层协议配置实验.doc">Lab 7: Application-Layer and Transport-Layer Protocol Configuration</a>]</p>
+            </article>
+
+            <article class="course-description">
+                <p><b>Special Research on the Future Internet</b><br>
+                Spring 2019, Teaching Assistant, Beijing Jiaotong University<br>
+                <a href="./files/《未来互联网综合专题研究》实验指南.pdf">Courseware</a></p>
+            </article>
+        </section>
+
+        <section id="group" aria-labelledby="graduate-students-heading">
+            <h3 id="graduate-students-heading"><span class="color-bar"></span>Supervised Graduate Students</h3>
+            <div class="student-grid">
+                <article class="photo-item">
+                    <div class="photo-header"><img src="img/ruichao.png" alt="Ruichao Zhang"><div class="name">Ruichao Zhang<br><span style="color:#000;font-weight:400;">2025–2028</span></div></div>
+                    <div class="info"><p><b>Research Interests:</b> Semantic Communication; Agent Networks
+                    <br><b>Publications:</b> JICN, APNOMS'26, IWCMC'26, Patent ×1
+                    <br><b>Internships:</b> N/A
+                    <br><b>Note:</b> Fourth graduate student; we worked together until June 2026.</p></div>
+                </article>
+                <article class="photo-item">
+                    <div class="photo-header"><img src="img/chufuming.png" alt="Fuming Chu"><div class="name"><a href="https://blog.csdn.net/qq_72505850">Fuming Chu</a><br><span style="color:#000;font-weight:400;">2025–2028</span></div></div>
+                    <div class="info"><p><b>Research Interests:</b> RDMA
+                    <br><b>Publications:</b> APNOMS'26, Patent ×4
+                    <br><b>Internships:</b> N/A
+                    <br><b>Note:</b> Third graduate student; we worked together until June 2026.</p></div>
+                </article>
+                <article class="photo-item">
+                    <div class="photo-header"><img src="img/zhangyonghao.png" alt="Yonghao Zhang"><div class="name">Yonghao Zhang<br><span style="color:#000;font-weight:400;">2025–2028</span></div></div>
+                    <div class="info"><p><b>Research Interests:</b> In-band Network Telemetry
+                    <br><b>Publications:</b> CSR, APNOMS'26
+                    <br><b>Internships:</b> N/A
+                    <br><b>Note:</b> Second graduate student; we worked together until June 2026.</p></div>
+                </article>
+                <article class="photo-item">
+                    <div class="photo-header"><img src="img/xindong.jpg" alt="Xin Dong"><div class="name">Xin Dong<br><span style="color:#000;font-weight:400;">2024–2027</span></div></div>
+                    <div class="info"><p><b>Research Interests:</b> Virtual Networks; FPGA Network Virtualization; QUIC
+                    <br><b>Publications:</b> FGCS, IJNM, APNOMS'25, ICCCN'25, Patent ×6
+                    <br><b>Internships:</b> Inspur, POSTECH
+                    <br><b>Note:</b> First graduate student; National Scholarship recipient in 2025; we worked together until June 2026.</p></div>
+                </article>
             </div>
-     
-        
-    </div>
-    <footer>
-      <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
-  </footer>
+        </section>
 
-<!-- Back to top button -->
-<a href="#" id="back-to-top" title="Back to Top">
-    <i class="fas fa-arrow-up"></i>
-</a>
+        <section aria-labelledby="undergraduate-students-heading">
+            <h3 id="undergraduate-students-heading"><span class="color-bar"></span>Supervised Undergraduate Student</h3>
+            <div class="student-grid">
+                <article class="photo-item">
+                    <div class="photo-header"><img src="img/sui.png" alt="Zongrui Sui"><div class="name">Zongrui Sui<br><span style="color:#000;font-weight:400;">2021–2025</span></div></div>
+                    <div class="info"><p><b>Research Interests:</b> FPGA Network Virtualization; Virtual Networks
+                    <br><b>Publications:</b> APNOMS'25, CoNEXT'25 Workshop, Patent ×1
+                    <br><b>Internships:</b> Inspur
+                    <br><b>Note:</b> Undergraduate research intern.</p></div>
+                </article>
+            </div>
+        </section>
+    </main>
 
-<script>
-    // Back to top button
-    window.onscroll = function() {
-        var backToTopBtn = document.getElementById("back-to-top");
-        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-            backToTopBtn.style.display = "block";
-        } else {
-            backToTopBtn.style.display = "none";
-        }
-    };
-
-    // Click event for back to top button
-    document.getElementById("back-to-top").addEventListener("click", function(e) {
-        e.preventDefault();
-        // Smooth scroll to top
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    });
-</script>
+    <footer><p class="ai-credit">This website was built with the assistance of AI models including ChatGPT, Claude, Step, and Qwen.</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p></footer>
+    <a href="#" id="back-to-top" title="Back to Top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+    <script src="js/site-en.js"></script>
 </body>
 </html>

@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>谭立状</title>
     <meta name="description" content="谭立状的教学课程、研究生与本科生指导情况。">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
     <style>
         .course-description {
@@ -233,14 +236,24 @@
     <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/teaching.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/teaching_cn.html">
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/teaching.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
 <body>
+    <nav class="top-nav" aria-label="顶部导航">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">日程</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">链接</a>
+        </div>
+    </nav>
   <header>
     <h1><a href="index_cn.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">谭立状 (Lizhuang Tan)</span></span></a></h1>
     <nav>
         <a href="index_cn.html">主页</a>
               <a href="teaching_cn.html" class="active">教学</a>
-              <a href="projects_cn.html">科研</a>
+              <a href="research_cn.html">科研</a>
+              <a href="engineering_cn.html">工程</a>
         <a href="photos_cn.html">相册</a>
         <a href="index.html" style="font-size: 2em;">
             <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
@@ -273,6 +286,7 @@
                 2023年秋季学期，64课时，齐鲁工业大学<br/>
                 <a href="./files/计算机网络-2023秋季学期/计算机网络-课程安排.pdf">课程安排</a><br/>
                 <b>理论部分：</b>
+                </p>
                 <table border="1" bgcolor="#fffff0" cellpadding="0" cellspacing="1">
                 <tr>
                   <th align="center" >概述</th>
@@ -363,9 +377,8 @@
                 </tr>
                 
                 </table>
-              
-                <br/>
-                <b>实验部分：</b><br/>
+               <p>
+               <b>实验部分：</b><br/>
                 [<a href="./files/计算机网络-2023秋季学期/《计算机网络》实验指南.pdf">实验指南</a>]<br/>
                 [<a href="https://www.packettracernetwork.com">实验软件</a>]<br/>
                 [<a href="./files/计算机网络-2023秋季学期/实验1-思科仿真器及交换机基本配置实验.doc">实验1：思科仿真器及交换机基本配置实验</a>]<br/>
@@ -375,6 +388,7 @@
                 [<a href="./files/计算机网络-2023秋季学期/实验5-标准IP访问控制列表配置实验.doc">实验5：标准IP访问控制列表配置实验</a>]<br/>
                 [<a href="./files/计算机网络-2023秋季学期/实验6-网络地址转换NAT配置实验.doc">实验6：网络地址转换NAT配置实验</a>]<br/>
                 [<a href="./files/计算机网络-2023秋季学期/实验7-应用层及传输层协议配置实验.doc">实验7：应用层及传输层协议配置实验</a>]<br/>
+                </p>
               </div>
 
             <div class="course-description">
@@ -458,7 +472,8 @@
     </div>
 
     <footer>
-      <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
+      <p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
   </footer>
 
 <!-- 回到顶部按钮 -->

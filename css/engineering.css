@@ -1,0 +1,240 @@
+:root {
+    --engineering-accent: #9b0d31;
+    --engineering-accent-dark: #7b0925;
+    --engineering-accent-soft: rgba(155, 13, 49, 0.08);
+    --engineering-border: #eaeaea;
+    --engineering-text: #222;
+    --engineering-muted: #666;
+}
+
+.engineering-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    padding: 0 0 10px;
+    margin-bottom: 24px;
+}
+
+.engineering-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid var(--engineering-border);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.engineering-card:hover {
+    border-color: rgba(155, 13, 49, 0.2);
+    box-shadow: 0 6px 18px rgba(155, 13, 49, 0.09);
+    transform: none;
+}
+
+.engineering-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.engineering-card-header .engineering-card-icon {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    border-radius: 4px;
+    font-size: 0.7em;
+}
+
+.engineering-card-header h3 {
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.35;
+}
+
+.engineering-card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    color: var(--engineering-accent);
+    background: var(--engineering-accent-soft);
+    font-size: 1.15em;
+}
+
+.engineering-card h3 {
+    margin: 0 0 6px;
+    color: var(--engineering-accent);
+    font-size: 1em;
+    line-height: 1.45;
+}
+
+.engineering-card p {
+    margin: 0;
+    color: #444;
+    font-size: 0.92em;
+    line-height: 1.7;
+}
+
+.engineering-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.engineering-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    color: var(--engineering-accent);
+    background: var(--engineering-accent-soft);
+    font-size: 0.84em;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.engineering-links a:hover {
+    background: rgba(155, 13, 49, 0.16);
+}
+
+.engineering-note {
+    margin: 18px 0 0;
+    padding: 14px 16px;
+    border-left: 3px solid var(--engineering-accent);
+    border-radius: 0 8px 8px 0;
+    color: #444;
+    background: #faf7f8;
+    font-size: 0.9em;
+    line-height: 1.7;
+}
+
+/* Shared section progress and back-to-top controls for the engineering pages. */
+.side-progress {
+    display: none;
+    position: fixed;
+    right: max(20px, calc(50% - 752px));
+    top: 50%;
+    z-index: 50;
+    width: 92px;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding-left: 4px;
+    transform: translateY(-50%);
+    color: #b8b8b8;
+    font-size: 11px;
+    line-height: 1.35;
+    scrollbar-width: thin;
+}
+
+@media (min-width: 1440px) {
+    .side-progress {
+        display: block;
+    }
+}
+
+.side-progress-rail {
+    position: absolute;
+    left: 6px;
+    top: 4px;
+    bottom: 4px;
+    width: 2px;
+    overflow: hidden;
+    border-radius: 1px;
+    background: #f2f2f2;
+}
+
+.side-progress-fill {
+    width: 100%;
+    height: 0;
+    background: #d4d4d4;
+    transition: height 0.15s linear;
+}
+
+.side-progress-list {
+    position: relative;
+    margin: 0;
+    padding: 0 0 0 16px;
+    list-style: none;
+}
+
+.side-progress-list li {
+    position: relative;
+    margin-bottom: 9px;
+}
+
+.side-progress-list a {
+    display: block;
+    overflow: hidden;
+    color: #b8b8b8;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.side-progress-list a::before {
+    content: "";
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #e6e6e6;
+    transform: translateY(-50%);
+}
+
+.side-progress-list li.active a {
+    color: #000;
+    font-weight: 700;
+}
+
+#back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 99;
+    display: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #fff;
+    background: var(--engineering-accent);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    text-decoration: none;
+    line-height: 40px;
+    opacity: 0.85;
+    transition: all 0.3s ease;
+}
+
+#back-to-top:hover {
+    background: var(--engineering-accent-dark);
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .engineering-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #back-to-top {
+        right: 15px;
+        bottom: 15px;
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+    }
+}

@@ -1,0 +1,22 @@
+/* Shared content layout: match the index page on every screen size. */
+.container,
+.en-site .container,
+html[lang="zh-CN"] .container {
+    width: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: content-box;
+}
+
+footer p {
+    margin: 0;
+    color: #888;
+}
+
+.ai-credit {
+    margin: 2px 0 0;
+    color: #888;
+    font-size: 0.9em;
+    line-height: 1.5;
+}

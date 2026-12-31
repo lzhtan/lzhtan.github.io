@@ -4,865 +4,410 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Homepage of Lizhuang Tan, researcher in high-speed network measurement, testing and management, software-defined networking and data center networks.">
-    <meta name="keywords" content="Lizhuang Tan, tanlizhuang, 谭立状, 齐鲁工业大学, 国家超级计算济南中心, 山东省计算中心, 济南超算, 超算互联网, 山东算网"/>
-    <meta name="author" content="Lizhuang Tan"/>
+    <meta name="keywords" content="Lizhuang Tan, tanlizhuang, 谭立状, 齐鲁工业大学, 国家超级计算济南中心, 山东省计算中心, 济南超算, 超算互联网, 山东算网">
+    <meta name="author" content="Lizhuang Tan">
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
-    <title>Lizhuang Tan | High-Speed Network Measurement, Testing and Management</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <title>Lizhuang Tan</title>
+    <link rel="preload" href="img/tan.jpg" as="image">
+    <link rel="preload" href="img/video/pcm_video.avif" as="image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
-    <style>
-        /* 确保主体内容有相对定位 */
-        body {
-            position: relative;
-            min-height: 100vh;
-            margin: 0;
-            background-color: white;
-        }
-        .profile {
-            position: relative; /* 使其相对于正常流 */
-            transform: translateY(10px); /* 隐藏在视口下方 */
-            opacity: 0; /* 初始透明度为0 */
-            animation: slideUp 0.5s forwards; /* 应用动画 */
-        }
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
 
-        /* 定义动画效果 */
-        @keyframes slideUp {
-            to {
-                transform: translateY(0); /* 动画结束时的位置 */
-                opacity: 1; /* 动画结束时的透明度 */
-            }
-        }
-        /* 确保内容容器样式正确 */
-        .container {
-            position: relative;
-            z-index: 1;
-            background: transparent;
-        }
-        .about a {
-            color: #9b0d31;
-            text-decoration: none;
-        }
-        .about p {
-            text-align: justify;
-        }
-        
-        .about a:hover {
-            text-decoration: underline;
-        }
-        .about-detail {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 20px;
-            padding: 15px;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            text-align: justify;
-        }
-        .about-image {
-            margin-right: 20px;
-            flex: 0 0 auto;
-        }
-
-        .about-image img {
-            width: 100%;
-            max-width: 80px;
-            height: auto;
-            border-radius: 5px;
-        }
-
-        .text-container {
-            flex: 1;
-        }
-
-        .about-detail h3 {
-            margin-top: 0;
-            color: #9b0d31;
-            margin: 0 0 0 0;
-            padding: 0 0 0 0;
-        }
-        
-        .about-detail p {
-            margin: 0 0 0 0;
-            padding: 0 0 0 0;
-            text-align: justify;
-
-        }
-        
-        /* 最后一个about-detail元素，减少底部间距 */
-        .about-detail:last-of-type {
-            margin-bottom: 0 !important;
-        }
-
-        .profile a {
-            color: #000000;
-            text-decoration: none;
-        }
-
-        /* Compact profile card */
-        .profile.profile-compact {
-            padding: 16px 20px;
-            gap: 20px;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-
-        .profile.profile-compact img {
-            width: 110px;
-            margin-right: 0;
-            flex-shrink: 0;
-        }
-
-        .profile.profile-compact .information {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .profile.profile-compact h2 {
-            font-size: 1.15em;
-            font-weight: 600;
-            margin: 0 0 8px;
-        }
-
-        .profile.profile-compact .profile-email {
-            margin: 0 0 12px;
-        }
-
-        .profile.profile-compact .profile-email a {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: #64748b;
-            font-size: 0.95em;
-        }
-
-        .profile.profile-compact .profile-email a:hover {
-            color: #9b0d31;
-        }
-
-        .profile.profile-compact .profile-email i {
-            color: #9b0d31;
-            margin-right: 0;
-        }
-
-        .profile.profile-compact .icon-container {
-            position: static;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .profile.profile-compact .icon-container a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 34px;
-            height: 34px;
-            border-radius: 50%;
-            background: rgba(155, 13, 49, 0.08);
-            color: #9b0d31;
-            transition: background-color 0.2s ease, transform 0.2s ease;
-        }
-
-        .profile.profile-compact .icon-container a:hover {
-            background: rgba(155, 13, 49, 0.16);
-            transform: translateY(-1px);
-            color: #9b0d31;
-        }
-
-        .profile.profile-compact .icon-container i {
-            margin-right: 0;
-            font-size: 0.95em;
-        }
-
-        @media screen and (max-width: 1300px) {
-            .profile.profile-compact {
-                flex-direction: column;
-                text-align: center;
-                padding: 20px 16px;
-            }
-
-            .profile.profile-compact .information {
-                margin-top: 0;
-            }
-
-            .profile.profile-compact .profile-email a,
-            .profile.profile-compact .icon-container {
-                justify-content: center;
-            }
-        }
-
-        @keyframes slideIn {
-            from {
-                transform: translateY(20px); /* 从下方滑入 */
-                opacity: 0; /* 初始透明度为0 */
-            }
-            to {
-                transform: translateY(0); /* 到达最终位置 */
-                opacity: 1; /* 最终透明度为1 */
-            }
-        }
-        .card {
-            animation: slideIn 0.5s forwards; /* 应用动画 */
-            opacity: 0; /* 初始透明度为0 */
-        }
-        .card-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); /* 自适应列数 */
-            gap: 10px; /* 卡片之间的间距 */
-        }
-        .card {
-            background: #fff;
-            border: 1px solid #eaeaea;
-            border-radius: 8px;
-            padding: 10px; /* 卡片的内边距 */
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        /* 主题色底部线条特效 */
-        .card::before {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, #9b0d31, #c41e3a, #e74c3c);
-            transform: translateX(-100%);
-            transition: transform 0.4s ease;
-            z-index: 1;
-        }
-        
-        .card:hover::before {
-            transform: translateX(0);
-        }
-        
-        .card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-        }
-        .card-image {
-            width: 100%; /* 图片宽度自适应 */
-            height: auto; /* 高度自动调整 */
-            border-radius: 4px; /* 可选：为图片添加圆角 */
-            margin-top: 10px; /* 图片与文本之间的间距 */
-        }
-        .card a {
-            text-decoration: none;
-            color: #9b0d31;
-        }
-
-        .card a:hover {
-            color: #000000;
-        }
-        .card-content {
-            position: relative;
-            margin: 0; /* 移除内容的外边距 */
-            padding: 0; /* 移除内容的内边距 */
-        }
-        .news-date {
-            font-weight: bold;
-            color: #9b0d31;
-            line-height: 2; /* 调整行高，减少行间距 */
-            font-style: italic;
-            margin-bottom: 20px;
-        }
-        .card-content p {
-            margin: 0; /* 移除段落的外边距 */
-            line-height: 1.5; /* 调整行高，减少行间距 */
-        }
-        @media screen and (max-width: 1300px) {
-            .card-container {
-            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); /* 自适应列数 */
-        }
-        }
-        
-        /* 回到顶部按钮样式 */
-        #back-to-top {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            display: none;
-            background-color: #9b0d31;
-            color: white;
-            width: 40px;
-            height: 40px;
-            text-align: center;
-            line-height: 40px;
-            border-radius: 50%;
-            z-index: 99;
-            opacity: 0.8;
-            transition: all 0.3s ease;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-        }
-        
-        #back-to-top:hover {
-            background-color: #7b0925;
-            opacity: 1;
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-        }
-        
-        /* 添加平滑滚动效果 */
-        html {
-            scroll-behavior: smooth;
-        }
-        
-        /* 成果视频样式 */
-        .achievements {
-            margin: 0;
-        }
-        
-        .video-container {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-        }
-        
-        .video-title-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.7);
-            padding: 5px;
-            z-index: 3;
-        }
-        
-        .video-title-overlay h4 {
-            color: white;
-            margin: 0;
-            font-size: 0.9em;
-            text-align: center;
-            font-weight: 500;
-        }
-        
-        /* 视频标识样式 */
-        .video-badge {
-            position: absolute;
-            top: 8px;
-            right: 8px;
-            background: rgba(155, 13, 49, 0.9);
-            color: white;
-            padding: 6px 10px;
-            border-radius: 5px;
-            font-size: 0.75em;
-            font-weight: 500;
-            z-index: 4;
-            backdrop-filter: blur(2px);
-            box-shadow: 0 2px 8px rgba(155, 13, 49, 0.3);
-            transform: scale(1);
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            white-space: nowrap;
-            overflow: hidden;
-        }
-        
-        .video-badge i {
-            font-size: 0.8em;
-        }
-        
-        .video-badge:hover {
-            transform: scale(1.05);
-            background: rgba(155, 13, 49, 1);
-            box-shadow: 0 4px 12px rgba(155, 13, 49, 0.5);
-        }
-        
-        /* 添加闪烁效果 */
-        .video-badge::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.4) 50%, transparent 70%);
-            animation: shimmer 3s ease-in-out infinite;
-            border-radius: 5px;
-            pointer-events: none;
-        }
-        
-        @keyframes shimmer {
-            0% {
-                left: -100%;
-            }
-            100% {
-                left: 100%;
-            }
-        }
-        
-        .video-thumbnail {
-            position: relative;
-            width: 100%;
-            margin: 0;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease;
-        }
-        
-        .video-thumbnail:hover {
-            transform: scale(1.02);
-        }
-        
-        .thumbnail-img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-        }
-        
-        /* 永久显示的播放图标 */
-        .play-icon {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 60px;
-            height: 60px;
-            background: rgba(155, 13, 49, 0.9);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.5em;
-            z-index: 2;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
-        
-        .video-thumbnail:hover .play-icon {
-            background: rgba(155, 13, 49, 1);
-            transform: translate(-50%, -50%) scale(1.1);
-        }
-        
-        @media screen and (max-width: 768px) {
-            #back-to-top {
-                bottom: 15px;
-                right: 15px;
-                width: 35px;
-                height: 35px;
-                line-height: 35px;
-                font-size: 0.9em;
-            }
-            
-            .video-container {
-                grid-template-columns: 1fr;
-                gap: 10px;
-            }
-            
-            .video-thumbnail {
-                margin: 5px 0;
-            }
-            
-            .thumbnail-img {
-                height: 150px;
-            }
-            
-            .video-badge {
-                font-size: 0.7em;
-                padding: 4px 8px;
-                gap: 3px;
-            }
-            
-            .video-badge i {
-                font-size: 0.75em;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="css/jemdoc.css" type="text/css">
+    <link rel="stylesheet" href="css/site-en.css" type="text/css">
     <link rel="canonical" href="https://tanlizhuang.cn/index.html">
     <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/index.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/index_cn.html">
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/index.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
-<body>
+<body class="en-site index-en">
+    <nav class="top-nav" aria-label="Utility navigation">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">Schedule</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">Links</a>
+        </div>
+    </nav>
+
     <header>
         <h1><a href="index.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">Lizhuang Tan (谭立状)</span></span></a></h1>
-        <nav>
-            <a href="index.html" class="active">Home</a>
-            <a href="cv.html">CV</a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
             <a href="teaching.html">Teaching</a>
-            <a href="papers.html">Publication</a>
-            <a href="patents.html">Patent</a>
-            <a href="standard.html">Standard</a>
-            <a href="group.html">Group</a>
-            <a href="service.html">Service</a>
-            <a href="data.html">Data</a>
-            <a href="photos.html">Photo</a>
-            <a href="conference.html">Conference</a>
-            <a href="index_cn.html" style="font-size: 2em;">
-                <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
+            <a href="research.html">Research</a>
+            <a href="engineering.html">Engineering</a>
+            <a href="photos.html">Photos</a>
+            <a href="index_cn.html" class="language-switch" aria-label="切换到中文" title="切换到中文">
+                <img src="img/language-solid.svg" alt="中文" class="language-icon">
             </a>
         </nav>
     </header>
-    <div class="container">
-        <div class="profile profile-compact">
-            <img id="tan" src="./img/tan.jpg" alt="Lizhuang Tan">
-            <div class="information">
-                <h2>Lizhuang Tan (谭立状)</h2>
-                <p class="profile-email">
-                    <a href="mailto:johnney_tan@126.com"><i class="fas fa-envelope"></i>johnney_tan@126.com</a>
-                </p>
-                <div class="icon-container">
-                    <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fa-brands fa-google"></i></a>
-                    <a href="https://github.com/lzhtan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.cnblogs.com/lzhtan/" target="_blank" rel="noopener noreferrer" aria-label="Blog"><i class="fa-solid fa-square-rss"></i></a>
-                    <a href="https://www.linkedin.com/in/lizhuang-tan-436663336" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://orcid.org/0000-0001-6826-4596" target="_blank" rel="noopener noreferrer" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="about">
-            <h3><span class="color-bar"></span>About Me</h3>
-            <p>From October 2026 to the present, I have been working at <a href="https://bitintelligence.net/">BitIntelligence</a>, where I conduct research and development in high-performance networking under the leadership of Dr. <a href="https://luolayong.github.io" target="_blank" rel="noopener">Luo Layong</a>.
-            From July 2022 to June 2026, I worked at Shandong Computer Science Center (National Supercomputer Center in Ji'nan), Ji'nan, China. 
-            From October 2024 to October 2025, I was a visiting scholar in Prof. <a href="http://dpnm.postech.ac.kr/~jwkhong/" target="_blank" rel="noopener">James Won-Ki Hong</a>'s DPNM Lab at Pohang University of Science and Technology, Pohang, South Korea.
-            From April 2021 to June 2022, I worked as a R&D intern at the High-Speed ​​Network Team of ByteDance, working on RDMA/RoCE under the leadership of Dr. <a href="https://scholar.google.com/citations?user=8gJcbqYAAAAJ" target="_blank" rel="noopener">Zhuo Jiang</a>.</br>
-            In June 2022, I received my Ph.D. degree under the supervision of Prof. <a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">Wei Su</a>, from the National Engineering Research Center of Advanced Network Technologies, Beijing Jiaotong University, Beijing, China.
-            In June 2017, I received my Bachelor of Engineering degree in Communication Engineering and my Bachelor of Laws degree from Shandong Normal University, Ji'nan, China.</br>
-            My research interest is the <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener">Network Measurement, Testing and Management</a>, especially <a href="https://www.bilibili.com/video/BV1mh411k7rS" target="_blank" rel="noopener">Software-defined Networks</a> and <a href="https://space.bilibili.com/522278407/channel/collectiondetail?sid=2788892" target="_blank" rel="noopener">Data Center Network</a>. These all serve the <a href="https://www.bilibili.com/video/BV1xK411x75o" target="_blank" rel="noopener">National Supercomputing Internet</a>, which is a project that explore how to combine high-performance computing (supercomputing) with wide-area computer networks.</p>
-        </div>
-        <div class="about-detail">
-            <div class="about-image">
-                <img src="img/netmeasurement.jpeg" alt="Network Measurement Image">
-            </div>
-            <div class="text-container">
-                <h3>High-speed Network Measurement</h3>
-                <p>Proposed an SRv6 based active network telemetry architecture and implementation strategy <a style="color: #666;">(2nd Internet Architecture Academic Conference, China Information and Communications Conference, 2019)</a>. Integrated the segment routing label stack into custom probes by encoding it as IPv6 extension headers, and enabled flexible orchestration of telemetry instructions and paths with an improved breadth first search algorithm. This is among the earliest research efforts to combine SRv6 with INT in the field. Centered on two system goals, improving telemetry freshness and reducing telemetry intrusiveness, proposed a multi objective optimization method for selecting telemetry carrying flows <a style="color: #666;">(CN Patent 202010609191.7, 2020; APNOMS, 2021)</a>, and developed and open sourced an orchestration solver based on NSGA <a style="color: #666;">(Non dominated Sorting Genetic Algorithm)</a>. Proposed, early in the community, a hybrid in band telemetry task orchestration algorithm that fuses active and passive telemetry <a style="color: #666;">(APNOMS, 2022)</a>. Published a survey on in band network telemetry <a style="color: #666;">(Computer Networks, 2021)</a>, providing a systematic overview of core implementation techniques, optimization methods, and deployment practices. Proposed a coloring based packet loss detection and localization mechanism <a style="color: #666;">(IEEE Network Letters, 2021)</a> and a packet loss detection and localization solution for multipath scenarios, both of which were adopted by an in band telemetry reference specification. First identified flow coupled missing telemetry information, and proposed quality diagnosis and missing data recovery algorithms for in band telemetry <a style="color: #666;">(TNSM, 2021)</a>. First identified orchestration induced out of order telemetry and proposed a reordering architecture that combines online processing with offline sorting <a style="color: #666;">(APNOMS, 2025)</a>. Built the first spatiotemporal database for in band telemetry storage, <a href="https://github.com/lzhtan/Intdb" style="color: #000000;" target="_blank" rel="noopener">IntDB</a> <a style="color: #666;">(APNOMS Best Paper Nomination, 2025)</a>. Contributed to the design of Hostping, ByteDance’s in host latency monitoring and fault diagnosis system <a style="color: #666;">(NSDI, 2023)</a>, and the prototype has been deployed in ByteDance’s data center network monitoring system.</p>
-            </div>
-        </div>
-        <div class="about-detail">
-            <div class="about-image">
-                <img src="img/nettesting.jpeg" alt="Network Management">
-            </div>
-            <div class="text-container">
-                <h3>High-speed Network Testing</h3>
-                <p>Developed a prototype Software Defined Network Impairment Emulator <a style="color:#666;">(TNSM, 2026; ZL202320329297.0, ZL202310224941.2, 2023)</a>, with network impairment logic implemented on a programmable hardware switch. The design includes: (1) intent driven network impairment configuration <a style="color: #666;">(ZL2023117778457.0, 2023)</a>, enabling high level specification and automated translation of impairment policies; (2) serial and parallel composable deployment of impairment functions <a style="color: #666;">(HPCC, 2024)</a>, supporting flexible function chaining and hybrid execution models; and (3) fine grained impairment realization through CPU–Tofino co design, leveraging coordinated control plane and data plane processing. The system satisfies both functional and performance requirements for realistic network impairment emulation, significantly enhances the programmability and expressiveness of impairment modeling, and effectively reduces the cost and operational overhead of network testing and experimentation.
-                </p>
-            </div>
-        </div>
-        <div class="about-detail">
-            <div class="about-image">
-                <img src="img/netmanagement.jpeg" alt="Network Measurement Image">
-            </div>
-            <div class="text-container">
-                <h3>High-speed Network Management</h3>
-                <p>(1) <b>Network Management</b>: Proposed a preference aware and two sided matching based traffic scheduling framework for data centers, formulating the path flow assignment problem with preference ordering and developing a two sided matching algorithm that jointly ensures stability and optimality of the matching outcome <a style="color: #666;">(ETT Cover Paper, 2022)</a>. Designed a service function chain aggregation mapping algorithm by modeling function chain placement as a mixed integer linear programming problem; the proposed approach significantly reduces both operational cost and end to end latency <a style="color: #666;">(JNCA, 2024)</a>. Developed a lossless network waterline auto tuning mechanism, <a href="https://github.com/lzhtan/bytetuning" style="color: #000000;" target="_blank" rel="noopener">ByteTuning</a> <a style="color: #666;">(TCC, 2024)</a>, which enables end to end RoCEv2 performance optimization across switches and NICs. By minimizing port coverage sets, applying data aggregation, and introducing configuration language translation, the system reduces the search space and improves tuning efficiency; the prototype has been deployed in ByteDance’s data center network. To address performance bottlenecks in dynamic reconfiguration of FPGA based NICs, proposed a space division multiplexing based FPGA virtualized networking architecture <a style="color: #666;">(APNOMS, 2025)</a>, substantially improving resource utilization and processing throughput. Implemented an asynchronous traffic shaping prototype based on the BMv2 software switch <a style="color: #666;">(APNOMS, 2023)</a>, including working components, worker threads, and shaping parameter configuration; in both single priority and multi priority scenarios, the measured queuing delay remains below the theoretical delay bound.</p> <p>(2) <b>Network Transport</b>: Proposed DCQUIC, a QUIC based transport protocol tailored for data center networks <a style="color: #666;">(INFOCOM ICCCN, 2021)</a>, and further accelerated connection establishment by offloading key negotiation to FPGA hardware <a style="color: #666;">(ICCCN, 2025)</a>. Compared with DCTCP and DCUDP, DCQUIC demonstrates superior performance in connection setup latency, transmission efficiency, flexibility, and reliability. Open sourced a modular QUIC development prototype <a style="color: #666;">(CoNEXT Poster, 2020)</a> and the <a href="https://github.com/lzhtan/OpenQUIC" style="color: #000000;" target="_blank" rel="noopener">OpenQUIC</a> project, which standardizes congestion control, flow control, and cryptographic modules to enhance extensibility and interoperability. Proposed the proactive connection migration mechanism <a style="color: #666;">(IJNM Cover Paper, 2025; MobiQuitous, 2020)</a> for QUIC that decouples connection management from vertical and horizontal network handovers, applies multi armed bandit based exploration and exploitation of link quality, and leverages redundant access with adaptive migration to improve reliability and performance; an IETF Internet Draft has been submitted. Proposed MPDTP, a block scheduling mechanism for multipath transport <a style="color: #666;">(NaNA Best Paper Award, 2021)</a>, which jointly considers path delay, throughput, and block deadline characteristics to significantly improve transmission efficiency.</p> <p>(3) <b>Supercomputing Internet / Shandong Computing Network</b>: Authored the monograph <i>Network Operating System SONiC: Principles, Technologies, and Practice</i>. Designed a SDWAN-based networking architecture for the Supercomputing Internet, and led the drafting of the national standard “Intelligent Computing - Supercomputing Internet - Technical Requirements for Networking.”</p>
-            </div>
-        </div>
-        
-        <!-- 成果视频 -->
-        <div class="achievements">
-            <div class="video-container">
-                <div class="video-thumbnail">
-                    <div class="video-badge">
-                        <i class="fas fa-video"></i> Video
-                    </div>
-                    <div class="play-icon">
-                        <i class="fas fa-play"></i>
-                    </div>
-                    <div class="video-title-overlay">
-                        <h4>Proactive Connection Migration</h4>
-                    </div>
-                    <img src="img/video/pcm_video.avif" alt="Active Connection Migration Video Thumbnail" class="thumbnail-img">
-                </div>
-                <div class="video-thumbnail">
-                    <div class="video-badge">
-                        <i class="fas fa-video"></i> Video
-                    </div>
-                    <div class="play-icon">
-                        <i class="fas fa-play"></i>
-                    </div>
-                    <div class="video-title-overlay">
-                        <h4>Spatiotemporal Database for Telemetry</h4>
-                    </div>
-                    <img src="img/video/intdb_video.avif" alt="Telemetry Time Series Database Video Thumbnail" class="thumbnail-img">
-                </div>
-                <div class="video-thumbnail">
-                    <div class="video-badge">
-                        <i class="fas fa-video"></i> Video
-                    </div>
-                    <div class="play-icon">
-                        <i class="fas fa-play"></i>
-                    </div>
-                    <div class="video-title-overlay">
-                        <h4>In-band Network Telemetry</h4>
-                    </div>
-                    <img src="img/video/int_video.avif" alt="In-band Network Telemetry Video Thumbnail" class="thumbnail-img">
-                </div>
-                <div class="video-thumbnail">
-                  <div class="video-badge">
-                      <i class="fas fa-video"></i> Video
-                  </div>
-                  <div class="play-icon">
-                      <i class="fas fa-play"></i>
-                  </div>
-                  <div class="video-title-overlay">
-                      <h4>Reliable Network Telemetry</h4>
-                  </div>
-                  <img src="img/video/losssight.avif" alt="可靠网络遥测视频缩略图" class="thumbnail-img">
-              </div>
-              <div class="video-thumbnail">
-                  <div class="video-badge">
-                      <i class="fas fa-video"></i> Video
-                  </div>
-                  <div class="play-icon">
-                      <i class="fas fa-play"></i>
-                  </div>
-                  <div class="video-title-overlay">
-                      <h4>Non-disruptive Warm Reboot for SONiC</h4>
-                  </div>
-                  <img src="img/video/sonic.avif" alt="SONiC视频缩略图" class="thumbnail-img">
-              </div>
-            </div>
-        </div>
 
-        <div class="news">
-            <h3><span class="color-bar"></span>News</h3>
+    <main class="container">
+        <section class="profile profile-compact" aria-label="Profile">
+            <div class="information">
+                <img id="tan" src="./img/tan.jpg" alt="Lizhuang Tan">
+                <h2>
+                    <span class="profile-name-desktop">谭立状<br><span class="profile-name-en">Lizhuang Tan</span></span>
+                    <span class="profile-name-mobile">Lizhuang Tan（谭立状）</span>
+                    <button type="button" id="name-audio-button" class="name-audio" aria-label="Play Chinese pronunciation of name" aria-pressed="false" title="Play name pronunciation">
+                        <i class="fas fa-volume-high" aria-hidden="true"></i>
+                    </button>
+                </h2>
+                <audio id="name-audio" src="files/tanlizhuang-chinese.mp3" preload="none" hidden></audio>
+                <div class="icon-container">
+                    <a href="mailto:johnney_tan@126.com" class="profile-tooltip" data-tooltip="johnney_tan@126.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                    <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fa-brands fa-google" aria-hidden="true"></i></a>
+                    <a href="https://github.com/lzhtan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="https://www.cnblogs.com/lzhtan/" target="_blank" rel="noopener noreferrer" aria-label="Blog"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
+                    <a href="https://www.linkedin.com/in/lizhuang-tan-436663336" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://space.bilibili.com/7346870" target="_blank" rel="noopener noreferrer" aria-label="Bilibili"><i class="fab fa-bilibili" aria-hidden="true"></i></a>
+                    <a href="javascript:void(0)" onclick="openModal()" role="button" aria-label="WeChat"><i class="fab fa-weixin" aria-hidden="true"></i></a>
+                    <a href="https://orcid.org/0000-0001-6826-4596" target="_blank" rel="noopener noreferrer" aria-label="ORCID"><i class="fab fa-orcid" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <img class="profile-calligraphy" src="img/calligraphy/flower-youth-cropped.webp" alt="Flowers bloom again, but youth never returns" decoding="async">
+        </section>
+
+        <section class="about" aria-labelledby="about-heading">
+            <h3 id="about-heading"><span class="color-bar"></span>Work and Education</h3>
+            <p>
+                From October 2026 to the present, I have been working at <a href="https://bitintelligence.net/">BitIntelligence</a>, where I conduct research and development in high-performance networking under the leadership of Dr. <a href="https://luolayong.github.io" target="_blank" rel="noopener">Layong Luo</a>.
+                From July 2022 to June 2026, I worked at the Shandong Computer Science Center (National Supercomputer Center in Ji'nan), Qilu University of Technology (Shandong Academy of Sciences), where I conducted research on the Supercomputing Internet and the Shandong Computing Network.
+                From October 2024 to September 2025, I was a visiting scholar in Prof. <a href="http://dpnm.postech.ac.kr/~jwkhong/" target="_blank" rel="noopener">James Won-Ki Hong</a>'s DPNM Lab at Pohang University of Science and Technology, Pohang, South Korea, where I worked on the network intelligence plane.
+                From April 2021 to June 2022, I worked as an R&amp;D intern at the High-Speed Network Team of ByteDance, working on RDMA/RoCE under the leadership of Dr. <a href="https://scholar.google.com/citations?user=8gJcbqYAAAAJ" target="_blank" rel="noopener">Zhuo Jiang</a>.<br>
+                In June 2022, I received my Ph.D. degree in Information and Communication Engineering from the National Engineering Research Center of Advanced Network Technologies (formerly the National Engineering Laboratory for Next-Generation Internet Interconnection Devices), School of Electronic Information Engineering, Beijing Jiaotong University, under the supervision of Prof. <a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">Wei Su</a>. In 2019, I passed China's National Unified Legal Profession Qualification Examination. In June 2017, I received my Bachelor of Engineering degree in Communication Engineering and my Bachelor of Laws degree from Shandong Normal University, Ji'nan, China.
+            </p>
+
+            <h3 id="research-heading"><span class="color-bar"></span>Research Overview</h3>
+            <p>
+                My research focuses on <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener">high-speed network measurement, testing and management</a>, with <a href="https://www.bilibili.com/video/BV1mh411k7rS" target="_blank" rel="noopener">software-defined networks</a> and <a href="https://space.bilibili.com/522278407/channel/collectiondetail?sid=2788892" target="_blank" rel="noopener">data (intelligent computing) center networks</a>.
+            </p>
+        </section>
+
+        <section class="about-detail" aria-labelledby="measurement-heading">
+            <div class="about-image">
+                <img src="img/netmeasurement.jpeg" alt="Network Measurement">
+            </div>
+            <div class="text-container">
+                <h3 id="measurement-heading">High-speed Network Measurement</h3>
+                <p>Proposed an SRv6-based active network telemetry architecture and implementation strategy <span class="citation">(2nd Internet Architecture Academic Conference, China Information and Communications Conference, 2019)</span>. Integrated the segment routing label stack into custom probes by encoding it as IPv6 extension headers, and enabled flexible orchestration of telemetry instructions and paths with an improved breadth-first search algorithm. This is among the earliest research efforts to combine SRv6 with INT in the field. Centered on two system goals—improving telemetry freshness and reducing telemetry intrusiveness—proposed a multi-objective optimization method for selecting telemetry-carrying flows <span class="citation">(CN Patent 202010609191.7, 2020; APNOMS, 2021)</span>, and developed and open-sourced an orchestration solver based on NSGA <span class="citation">(Non-dominated Sorting Genetic Algorithm)</span>. Proposed, early in the community, a hybrid in-band telemetry task orchestration algorithm that fuses active and passive telemetry <span class="citation">(APNOMS, 2022)</span>. Published a survey on in-band network telemetry <span class="citation">(Computer Networks, 2021)</span>, providing a systematic overview of core implementation techniques, optimization methods, and deployment practices; the work received the Second Prize in basic theoretical research and technological innovation applications in the field of network information security in Ji'nan. Published a survey on in-band network telemetry orchestration <span class="citation">(Computer Science Review, 2026)</span>, modeling, classifying, and forecasting active, passive, and hybrid in-band network telemetry task orchestration technologies. First identified flow-coupled missing telemetry information, and proposed quality diagnosis and missing-data recovery algorithms for in-band telemetry <span class="citation">(TNSM, 2021)</span>. Proposed a coloring-based packet loss detection and localization mechanism <span class="citation">(IEEE Network Letters, 2021)</span> and a packet loss detection and localization solution for multipath scenarios; both were adopted by an in-band telemetry reference specification. First identified orchestration-induced out-of-order telemetry and proposed a reordering architecture that combines online processing with offline sorting <span class="citation">(APNOMS, 2025)</span>. Built the first spatiotemporal database for in-band telemetry storage, <a href="https://github.com/lzhtan/Intdb" target="_blank" rel="noopener">IntDB</a> <span class="citation">(APNOMS Best Paper Nomination, 2025)</span>, with query efficiency superior to InfluxDB. Contributed to the design of Hostping, ByteDance's in-host latency monitoring and fault diagnosis system <span class="citation">(NSDI, 2023)</span>, and the prototype has been deployed in ByteDance's data center network monitoring system. Led the drafting of the CCSA industry standard <i>Technical Requirements for Software-Defined Network Controllers Supporting In-band Telemetry</i>.</p>
+            </div>
+        </section>
+
+        <section class="about-detail" aria-labelledby="testing-heading">
+            <div class="about-image">
+                <img src="img/nettesting.jpeg" alt="Network Testing">
+            </div>
+            <div class="text-container">
+                <h3 id="testing-heading">High-speed Network Testing</h3>
+                <p>Developed a prototype Software Defined Network Impairment Emulator <span class="citation">(TNSM, 2026; ZL202320329297.0, ZL202310224941.2, 2023)</span>, with network impairment logic implemented on a programmable hardware switch. The design includes: (1) intent-driven network impairment configuration <span class="citation">(ZL2023117778457.0, 2023)</span>, enabling high-level specification and automated translation of impairment policies; (2) serial and parallel composable deployment of impairment functions <span class="citation">(HPCC, 2024)</span>, supporting flexible function chaining and hybrid execution models; and (3) fine-grained impairment realization through CPU–Tofino co-design, leveraging coordinated control-plane and data-plane processing. The system satisfies both functional and performance requirements for realistic network impairment emulation, significantly enhances the programmability and expressiveness of impairment modeling, and effectively reduces the cost and operational overhead of network testing and experimentation.</p>
+            </div>
+        </section>
+
+        <section class="about-detail" aria-labelledby="management-heading">
+            <div class="about-image">
+                <img src="img/netmanagement.jpeg" alt="Network Management">
+            </div>
+            <div class="text-container">
+                <h3 id="management-heading">High-speed Network Management</h3>
+                <p><b>(1) Network Management</b> Proposed a preference-aware and two-sided matching-based traffic scheduling framework for data centers, formulating the path-flow assignment problem with preference ordering and developing a two-sided matching algorithm that jointly ensures stability and optimality of the matching outcome <span class="citation">(ETT Cover Paper, 2022)</span>. Designed a service function chain aggregation mapping algorithm by modeling function chain placement as a mixed-integer linear programming problem; the proposed approach significantly reduces both operational cost and end-to-end latency <span class="citation">(JNCA, 2024)</span>. Developed a lossless network watermark auto-tuning mechanism, <a href="https://github.com/lzhtan/bytetuning" target="_blank" rel="noopener">ByteTuning</a> <span class="citation">(IEEE Transactions on Cloud Computing, 2025)</span>, which enables end-to-end RoCEv2 performance optimization across switches and NICs. By minimizing port coverage sets, applying data aggregation, and introducing configuration language translation, the system reduces the search space and improves tuning efficiency; the prototype has been deployed in ByteDance's data center network. Further proposed a digital-twin-based automatic watermark tuning mechanism for lossless networks <span class="citation">(APNOMS, 2026)</span>. To address performance bottlenecks in dynamic reconfiguration of FPGA-based NICs, proposed a space-division-multiplexing-based FPGA virtualized networking architecture <span class="citation">(Future Generation Computer Systems, 2026; APNOMS, 2025)</span>, substantially improving resource utilization and processing throughput. Implemented an asynchronous traffic shaping prototype based on the BMv2 software switch <span class="citation">(APNOMS, 2023)</span>, including working components, worker threads, and shaping parameter configuration; in both single-priority and multi-priority scenarios, the measured queuing delay remains below the theoretical delay bound.<br><b>(2) Network Transport</b> Proposed DCQUIC, a QUIC-based transport protocol tailored for data center networks <span class="citation">(INFOCOM ICCCN, 2021)</span>, and further accelerated connection establishment by offloading key negotiation to FPGA hardware <span class="citation">(ICCCN, 2025)</span>. Compared with DCTCP and DCUDP, DCQUIC demonstrates superior performance in connection setup latency, transmission efficiency, flexibility, and reliability. Open-sourced a modular QUIC development prototype <span class="citation">(CoNEXT Poster, 2020)</span> and the <a href="https://github.com/lzhtan/OpenQUIC" target="_blank" rel="noopener">OpenQUIC</a> project, which standardizes congestion control, flow control, and cryptographic modules to enhance extensibility and interoperability. Proposed the proactive connection migration mechanism <span class="citation">(IJNM Cover Paper, 2025; MobiQuitous, 2020)</span> for QUIC that decouples connection management from vertical and horizontal network handovers, applies multi-armed bandit-based exploration and exploitation of link quality, and leverages redundant access with adaptive migration to improve reliability and performance; an IETF Internet Draft has been submitted. Proposed MPDTP, a block scheduling mechanism for multipath transport <span class="citation">(NaNA Best Paper Award, 2021)</span>, which jointly considers path delay, throughput, and block deadline characteristics to significantly improve transmission efficiency. Proposed Age of Semantics (AoS), a new metric for machine video transmission scenarios <span class="citation">(IWCMC Best Paper Award, 2026)</span>. By combining age of semantic information with transport block size, the work effectively improves inference efficiency.<br><b>(3) Supercomputing Internet / Shandong Computing Network</b> Authored the monograph <i>Network Operating System SONiC: Principles, Technologies, and Practice</i>. Designed an SDWAN-based networking architecture for the Supercomputing Internet, and led the drafting of the national standard <i>Intelligent Computing—Supercomputing Internet—Technical Requirements for Networking</i>.</p>
+            </div>
+        </section>
+
+        <section class="achievements" aria-labelledby="videos-heading">
+            <h3 id="videos-heading"><span class="color-bar"></span>Research Demonstration Videos</h3>
+            <div class="video-container">
+                <a class="video-thumbnail" href="https://www.bilibili.com/video/BV1eaRhY9E4R/" target="_blank" rel="noopener noreferrer">
+                    <span class="video-badge"><i class="fas fa-video" aria-hidden="true"></i> Demo Video</span>
+                    <span class="play-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                    <span class="video-title-overlay"><span class="video-title-text">Proactive Connection Migration</span></span>
+                    <img src="img/video/pcm_video.avif" alt="Proactive Connection Migration Video Thumbnail" class="thumbnail-img">
+                </a>
+                <a class="video-thumbnail" href="https://www.bilibili.com/video/BV1PpT2zzELD/" target="_blank" rel="noopener noreferrer">
+                    <span class="video-badge"><i class="fas fa-video" aria-hidden="true"></i> Demo Video</span>
+                    <span class="play-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                    <span class="video-title-overlay"><span class="video-title-text">Spatiotemporal Database for Telemetry</span></span>
+                    <img src="img/video/intdb_video.avif" alt="Telemetry Spatiotemporal Database Video Thumbnail" class="thumbnail-img" loading="lazy">
+                </a>
+                <a class="video-thumbnail" href="https://www.bilibili.com/video/BV14Z4y1H7N2/" target="_blank" rel="noopener noreferrer">
+                    <span class="video-badge"><i class="fas fa-video" aria-hidden="true"></i> Demo Video</span>
+                    <span class="play-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                    <span class="video-title-overlay"><span class="video-title-text">In-band Network Telemetry</span></span>
+                    <img src="img/video/int_video.avif" alt="In-band Network Telemetry Video Thumbnail" class="thumbnail-img" loading="lazy">
+                </a>
+                <a class="video-thumbnail" href="https://www.bilibili.com/video/BV1CV411j7AX/" target="_blank" rel="noopener noreferrer">
+                    <span class="video-badge"><i class="fas fa-video" aria-hidden="true"></i> Demo Video</span>
+                    <span class="play-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                    <span class="video-title-overlay"><span class="video-title-text">Reliable Network Telemetry</span></span>
+                    <img src="img/video/losssight.avif" alt="Reliable Network Telemetry Video Thumbnail" class="thumbnail-img" loading="lazy">
+                </a>
+                <a class="video-thumbnail" href="https://www.bilibili.com/video/BV1VMJ4zhEQF/" target="_blank" rel="noopener noreferrer">
+                    <span class="video-badge"><i class="fas fa-video" aria-hidden="true"></i> Demo Video</span>
+                    <span class="play-icon"><i class="fas fa-play" aria-hidden="true"></i></span>
+                    <span class="video-title-overlay"><span class="video-title-text">Non-disruptive Warm Reboot for SONiC</span></span>
+                    <img src="img/video/sonic.avif" alt="SONiC Video Thumbnail" class="thumbnail-img" loading="lazy">
+                </a>
+            </div>
+        </section>
+
+        <section class="news" aria-labelledby="news-heading">
+            <h3 id="news-heading"><span class="color-bar"></span>Latest News</h3>
             <div class="card-container">
-                <div class="card">
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">06/2026</span>
-                        <p>Xin Dong's paper on FPGA network virtualization was accepted by Future Generation Computer Systems.</p>
+                        <p>We are organizing a special issue on <a href="https://mp.weixin.qq.com/s/0IsMKt8nsgUcxB80rgM1BQ" target="_blank" rel="noopener">Integrated Space-Air-Ground Resilient Networks</a> in <i>Telecommunication Science</i>. The submission deadline is March 31, 2027. Contributions are welcome.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">06/2026</span>
-                        <p>Ruichao Zhang's paper won the Best Paper Award at IWCMC'26.</p>
+                        <p>Xin Dong's paper on FPGA network virtualization was accepted by <i>Future Generation Computer Systems</i>.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">06/2026</span>
+                        <p>Ruichao Zhang's paper on machine video data transmission won the Best Paper Award at IWCMC'26.</p>
+                    </div>
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">05/2026</span>
-                        <p>INTO was accepted by Computer Science Review.</p>
+                        <p>The in-band network telemetry orchestration survey INTO was accepted by <i>Computer Science Review</i>.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">04/2026</span>
-                        <p>SDNIE was accepted by IEEE Transactions on Network and Service Management.</p>
+                        <p>SDNIE was accepted by <i>IEEE Transactions on Network and Service Management</i>.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">03/2026</span>
+                        <p>The CCSA industry standard <a href="papers/2026-INT.pdf">Technical Requirements for Software-Defined Network Controllers Supporting In-band Telemetry</a> was approved for project initiation. Participation is welcome.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">11/2025</span>
+                        <p>Xin Dong, a graduate student admitted in 2024, received the National Scholarship.</p>
+                    </div>
+                </article>
+                <article class="card card-tall">
                     <div class="card-content">
                         <span class="news-date">09/2025</span>
-                        <p>IntDB was selected as the Best Paper Award Candidate by APNOMS'25.</p>
+                        <p>IntDB was selected as a Best Paper Award Candidate at APNOMS'25.</p>
                     </div>
-                </div>
-                <div class="card" style="grid-column: span 1; grid-row: span 2;"> <!-- 占据2列2行 -->
+                </article>
+                <article class="card card-tall">
                     <div class="card-content">
                         <span class="news-date">07/2025</span>
-                        <p>PCM-QUIC was selected as the <a href="https://onlinelibrary.wiley.com/doi/10.1002/nem.70022" target="_blank" rel="noopener">FEATURED COVER</a> by International Journal of Network Management.</p>
-                        <img src="img/2025-论文-IJNM-Cover.jpg" class="card-image" alt="IJNM Cover">
+                        <p>PCM-QUIC was selected as the <a href="https://onlinelibrary.wiley.com/doi/10.1002/nem.70022" target="_blank" rel="noopener">Featured Cover</a> by the <i>International Journal of Network Management</i>.</p>
+                        <img src="img/2025-论文-IJNM-Cover.jpg" class="card-image" alt="International Journal of Network Management Cover" loading="lazy">
                     </div>
-                </div>
-                <div class="card" style="grid-column: span 1; grid-row: span 2;"> <!-- 占据1列2行 -->
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">04/2025</span>
+                        <p>The project <i>Key Technologies for High-Performance Large-Scale Multilevel Interconnected PCIe Switching Networks</i> was funded by the Shandong Provincial Natural Science Foundation Joint Fund.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">04/2025</span>
+                        <p>Graduate students Yonghao Zhang, <a href="https://blog.csdn.net/qq_72505850">Fuming Chu</a>, and Ruichao Zhang joined the <a href="teaching.html#group">research group</a>.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">02/2025</span>
+                        <p>The national standard <a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=34960702501C3C1DE06397BE0A0AA1D6" target="_blank" rel="noopener">Intelligent Computing—Supercomputing Internet—Technical Requirements for Networking</a> was approved for project initiation.</p>
+                    </div>
+                </article>
+                <article class="card card-tall">
                     <div class="card-content">
                         <span class="news-date">12/2024</span>
                         <p><i><a href="https://item.jd.com/14901460.html">Network Operating System SONiC: Principles, Technologies and Practices</a></i> was published and released.</p>
-                        <img src="img/2024-专著-SONIC.jpg" class="card-image" alt="Network Operating System SONiC 专著封面" style="box-shadow: 0 2px 10px rgba(152, 48, 48, 0.1);">
+                        <img src="img/2024-专著-SONIC.jpg" class="card-image" alt="Network Operating System SONiC Book Cover" loading="lazy">
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">10/2024</span>
-                        <p>ByteTuning is accepted by IEEE Transacitons on Cloud Computing.</p>
+                        <p>ByteTuning was accepted by <i>IEEE Transactions on Cloud Computing</i>.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">08/2024</span>
-                        <p>A project on Buffer Management of Data Center Networking was funded by the National Natural Science Foundation of China.</p>
+                        <p>The project <i>Research on Cache Management Methods for High-Speed Data Center Networks</i> was funded by the National Natural Science Foundation of China Young Scientists Fund.</p>
                     </div>
-                </div>
-                <div class="card" style="grid-column: span 1; grid-row: span 2;"> <!-- 占据2列2行 -->
+                </article>
+                <article class="card card-tall">
                     <div class="card-content">
                         <span class="news-date">07/2024</span>
-                        <p>I have been selected for the Korea-China Young Scientists Exchange Program and will be conducting network management research at <a href="https://cse.postech.ac.kr/">POSTECH</a>.</p>
-                        <img src="img/postech.png" class="card-image" alt="POSTECH 实验室">
+                        <p>I was selected for the Korea–China Young Scientists Exchange Program and conducted network management research at <a href="https://cse.postech.ac.kr/">POSTECH</a>.</p>
+                        <img src="img/postech.png" class="card-image" alt="POSTECH" loading="lazy">
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">07/2024</span>
+                        <p>The project <i>Research on the Current State of New Productive Forces in Shandong's Network Information Industry</i> was funded by the <a href="https://mp.weixin.qq.com/s?__biz=MzA5Mzg3Njk0OQ==&amp;mid=2653396167&amp;idx=1&amp;sn=5ee3680ef92f63938852040ca6c811e3" target="_blank" rel="noopener">Shandong Key Project on Soft Science in the Field of Network Information Security</a>.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">04/2024</span>
+                        <p>Xin Dong, a graduate student admitted in 2024, joined the <a href="teaching.html#group">research group</a>.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">02/2024</span>
+                        <p>I became a master's supervisor and welcome applications in Computer Science and Technology (academic) and Electronic Information (Computer Technology, professional). <a href="teaching.html#group">Prospective students are welcome to apply</a>.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">11/2023</span>
+                        <p><i>Research on Advances in Network Telemetry</i> received the 2023 <a href="./photos/20231101.jpg" target="_blank" rel="noopener">Second Prize in Basic Theoretical Research and Technological Innovation Applications in the Field of Network Information Security in Ji'nan</a>.</p>
+                    </div>
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">07/2023</span>
-                        <p>A project on In-band Network Telemetry was funded by the Natural Science Foundation of Shandong.
-                        </p>
+                        <p>The P4-based software-defined network impairment emulator was completed. Purchase inquiries are welcome.</p>
+                        <img src="photos/20230725.jpeg" class="card-image" alt="P4 Network Impairment Device" loading="lazy">
                     </div>
-                </div>
-                
-                <div class="card">
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <span class="news-date">07/2023</span>
+                        <p>The project <i>Research on In-band Network Telemetry Task Orchestration Algorithms</i> was funded by the Natural Science Foundation of Shandong.</p>
+                    </div>
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">05/2023</span>
-                        <p>LossSight won the <a href="./img/CRAIC2023.jpg" target="_blank" rel="noopener">second prize</a> of the 25th China Robotics and Artificial Intelligence Competition.
-                        </p>
+                        <p>LossSight won the <a href="./img/CRAIC2023.jpg" target="_blank" rel="noopener">Second Prize</a> at the 25th China Robotics and Artificial Intelligence Competition.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">12/2022</span>
-                        <p>We will host <a href="http://www.nana-conference.org/" target="_blank"  rel="noopener">NaNA'23</a> in Qingdao, P.R.China in Aug. 2023, and welcome submissions on networking. 
-                        </p>
+                        <p>We hosted <a href="http://www.nana-conference.org/" target="_blank" rel="noopener">NaNA'23</a> in Qingdao, China, in August 2023, and welcomed submissions on networking.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">11/2022</span>
-                        <p>A project on FPGA-based offloading in data centers was funded by the Natural Science Foundation of Shandong and Inspur Inc.
-                        </p>
+                        <p>The project <i>Research on FPGA-based Network Offloading for Data Centers</i> was funded by the Natural Science Foundation of Shandong and Inspur Inc.</p>
                     </div>
-                </div>
-                <div class="card" style="grid-column: span 1; grid-row: span 2;"> <!-- 占据2列2行 -->
+                </article>
+                <article class="card card-tall">
                     <div class="card-content">
                         <span class="news-date">08/2022</span>
-                        <p>Path-Flow Matching was selected as <a href="https://onlinelibrary.wiley.com/doi/10.1002/ett.4637" target="_blank" rel="noopener">FEATURED COVER PAPER</a> by Wiley Transactions on Emerging Telecommunications Technologies.
-                        </p>
-                        <img src="img/2019-论文-ETT-Cover.jpg" class="card-image" alt="ETT 期刊封面">
+                        <p>Path-Flow Matching was selected as a <a href="https://onlinelibrary.wiley.com/doi/10.1002/ett.4637" target="_blank" rel="noopener">Featured Cover Paper</a> by <i>Wiley Transactions on Emerging Telecommunications Technologies</i>.</p>
+                        <img src="img/2019-论文-ETT-Cover.jpg" class="card-image" alt="ETT Journal Cover" loading="lazy">
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">07/2022</span>
-                        <p>Participated in the China Computing Conference 2022 and made a <a href="https://www.cnii.com.cn/rmydb/202208/t20220803_401756.html" target="_blank" rel="noopener">report</a>.
-                        </p>
+                        <p>Participated in the China Computing Conference 2022 and gave a <a href="https://www.cnii.com.cn/rmydb/202208/t20220803_401756.html" target="_blank" rel="noopener">report</a>.</p>
                     </div>
-                </div>
-                <div class="card">
+                </article>
+                <article class="card">
                     <div class="card-content">
                         <span class="news-date">06/2022</span>
-                        <p>Got the PhD from Beijing Jiaotong University. Thanks to my mentor, Prof. <a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">Wei Su</a>.
-                        </p>
+                        <p>Received my Ph.D. from Beijing Jiaotong University. Thanks to my mentor, Prof. <a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">Wei Su</a>.</p>
                     </div>
-                </div>
+                </article>
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <footer>
         <div style="text-align: center; margin-bottom: 10px;">
             <a href="http://www.freevisitorcounters.com">Counter</a>
-            <script type="text/javascript" src="https://www.freevisitorcounters.com/auth.php?id=85e25c6db57126e15e18748c81b345f063d28241"></script>
-            <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1612739/t/2"></script>
+
         </div>
+        <p class="ai-credit">This website was built with the assistance of AI models including ChatGPT, Claude, Step, and Qwen.</p>
         <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
     </footer>
-    
-    <!-- 回到顶部按钮 -->
-    <a href="#" id="back-to-top" title="Back to Top">
-        <i class="fas fa-arrow-up"></i>
-    </a>
 
+    <a href="#" id="back-to-top" title="Back to Top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+
+    <div id="myModal" class="modal" onclick="closeModal(event)" role="dialog" aria-modal="true" aria-label="WeChat QR Code">
+        <div class="modal-content">
+            <img src="img/wechat.jpg" alt="WeChat QR Code">
+        </div>
+    </div>
+
+    <script src="js/site-en.js"></script>
     <script>
-        // 性能优化：卡片动画延迟执行
-        function animateCards() {
-            const cards = document.querySelectorAll('.card');
-            cards.forEach((card, index) => {
-                setTimeout(() => {
-                    card.style.opacity = '1';
-                    card.style.transform = 'translate3d(0, 0, 0)';
-                }, index * 100); // 每张卡片延迟100ms
-            });
+        function openModal() {
+            document.getElementById('myModal').style.display = 'flex';
         }
 
-        // 防抖函数优化滚动性能
-        function debounce(func, wait) {
-            let timeout;
-            return function executedFunction(...args) {
-                const later = () => {
-                    clearTimeout(timeout);
-                    func(...args);
-                };
-                clearTimeout(timeout);
-                timeout = setTimeout(later, wait);
-            };
+        function closeModal(event) {
+            const modal = document.getElementById('myModal');
+            if (!event || event.target === modal) modal.style.display = 'none';
         }
 
-        // 优化滚动事件处理
-        const optimizedScrollHandler = debounce(function() {
-            const backToTopBtn = document.getElementById("back-to-top");
-            const scrollTop = document.body.scrollTop || document.documentElement.scrollTop;
-            
-            if (scrollTop > 300) {
-                backToTopBtn.style.display = "block";
-            } else {
-                backToTopBtn.style.display = "none";
-            }
-        }, 10);
-
-        // 预加载关键资源
-        function preloadCriticalResources() {
-            const criticalImages = [
-                'img/tan.jpg',
-                'img/netmeasurement.jpeg',
-                'img/nettesting.jpeg',
-                'img/netmanagement.jpeg'
-            ];
-            
-            criticalImages.forEach(src => {
-                const link = document.createElement('link');
-                link.rel = 'preload';
-                link.as = 'image';
-                link.href = src;
-                document.head.appendChild(link);
-            });
-        }
-        
-        // 回到顶部按钮 - 使用优化后的滚动处理
-        window.addEventListener('scroll', optimizedScrollHandler, { passive: true });
-
-        // 点击回到顶部按钮
-        document.getElementById("back-to-top").addEventListener("click", function(e) {
-            e.preventDefault();
-            // 对于不支持scroll-behavior的浏览器，使用JavaScript滚动
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') document.getElementById('myModal').style.display = 'none';
         });
-        
-        // DOM加载完成后执行
-        document.addEventListener('DOMContentLoaded', function() {
-            // 启动卡片动画
-            setTimeout(animateCards, 500);
-            
-            // 预加载关键资源
-            preloadCriticalResources();
-            
-            // 播放按钮点击事件
-            const playIcons = document.querySelectorAll('.play-icon');
-            playIcons.forEach((playIcon, index) => {
-                playIcon.addEventListener('click', function(e) {
-                    e.stopPropagation(); // 阻止事件冒泡
-                    // 根据索引打开对应的哔哩哔哩视频
-                    const videoUrls = [
-                        'https://www.bilibili.com/video/BV1eaRhY9E4R/',
-                        'https://www.bilibili.com/video/BV1PpT2zzELD/',
-                        'https://www.bilibili.com/video/BV14Z4y1H7N2/',
-                        'https://www.bilibili.com/video/BV1CV411j7AX/',
-                        'https://www.bilibili.com/video/BV1VMJ4zhEQF/'
-                    ];
-                    if (videoUrls[index]) {
-                        window.open(videoUrls[index], '_blank');
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const audioButton = document.getElementById('name-audio-button');
+            const nameAudio = document.getElementById('name-audio');
+            if (audioButton && nameAudio) {
+                const setPlayingState = function (playing) {
+                    audioButton.classList.toggle('is-playing', playing);
+                    audioButton.setAttribute('aria-pressed', String(playing));
+                    audioButton.setAttribute('aria-label', playing ? 'Pause name pronunciation' : 'Play Chinese pronunciation of name');
+                    audioButton.title = playing ? 'Pause name pronunciation' : 'Play name pronunciation';
+                    audioButton.innerHTML = playing
+                        ? '<i class="fas fa-pause" aria-hidden="true"></i>'
+                        : '<i class="fas fa-volume-high" aria-hidden="true"></i>';
+                };
+                audioButton.addEventListener('click', function () {
+                    if (nameAudio.paused) {
+                        if (nameAudio.ended) nameAudio.currentTime = 0;
+                        nameAudio.play().catch(function () {});
+                    } else {
+                        nameAudio.pause();
                     }
                 });
+                nameAudio.addEventListener('play', function () { setPlayingState(true); });
+                nameAudio.addEventListener('pause', function () { setPlayingState(false); });
+                nameAudio.addEventListener('ended', function () { setPlayingState(false); });
+            }
+
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(function (card, index) {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(12px)';
+                setTimeout(function () {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, Math.min(index * 45, 600));
             });
         });
 
-        // 页面加载完成后的优化
-        window.addEventListener('load', function() {
-            // 移除加载状态
+        window.addEventListener('load', function () {
             document.body.classList.add('loaded');
-            
-            // 预加载下一页面资源（可选）
-            const nextPageUrls = ['papers.html', 'cv.html', 'teaching.html'];
-            nextPageUrls.forEach(url => {
+            ['teaching.html', 'research.html'].forEach(function (url) {
                 const link = document.createElement('link');
                 link.rel = 'prefetch';
                 link.href = url;
@@ -870,5 +415,22 @@
             });
         });
     </script>
-</body>
+<!-- Visitor counters are loaded after the page is interactive. -->
+    <script>
+        window.addEventListener('load', function () {
+            var sources = ['https://www.freevisitorcounters.com/auth.php?id=85e25c6db57126e15e18748c81b345f063d28241', 'https://www.freevisitorcounters.com/en/home/counter/1612739/t/2'];
+            var loadCounters = function () {
+                sources.forEach(function (src) {
+                    var script = document.createElement('script');
+                    script.async = true;
+                    script.src = src;
+                    document.body.appendChild(script);
+                });
+            };
+            if ('requestIdleCallback' in window) requestIdleCallback(loadCounters, { timeout: 3000 });
+            else setTimeout(loadCounters, 1200);
+        });
+    </script>
+
+    </body>
 </html>

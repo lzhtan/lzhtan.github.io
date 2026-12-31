@@ -7,9 +7,12 @@
     <meta name="keywords" content="Lizhuang Tan, 谭立状, 齐鲁工业大学, 国家超级计算济南中心, 山东省计算中心, 济南超算"/>
     <meta name="author" content="Lizhuang Tan"/>
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
-    <title>会议截止日期 | 谭立状</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+    <title>谭立状</title>
+
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
     <style>
     .sort-arrow {
@@ -126,17 +129,25 @@
         }
     </style>
     <link rel="canonical" href="https://tanlizhuang.cn/conference_cn.html">
-    <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/conference.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/conference_cn.html">
-    <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/conference.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
 <body>
+    <nav class="top-nav" aria-label="顶部导航">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">日程</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">链接</a>
+        </div>
+    </nav>
     <header>
         <h1><a href="index_cn.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">谭立状 (Lizhuang Tan)</span></span></a></h1>
         <nav>
             <a href="index_cn.html">主页</a>
             <a href="teaching_cn.html">教学</a>
-            <a href="projects_cn.html">科研</a>
+            <a href="research_cn.html">科研</a>
+            <a href="engineering_cn.html">工程</a>
           <a href="photos_cn.html">相册</a>
           <a href="conference_cn.html" class="active">会议DDL</a>
           <a href="index.html" style="font-size: 2em;">
@@ -578,7 +589,6 @@
   <td align="center" >Honolulu, Hawaii, USA</td>
   <td align="center" >2026/08/04</td>
   <td align="center" >C</td>
-</tr>
 </tr>
 <tr>
   <td align="center" ><a href="https://www.usenix.org/conference/usenixsecurity26">USENIX Security'26</a></td>
@@ -1031,14 +1041,11 @@ document.getElementById("back-to-top").addEventListener("click", function(e) {
 });
 </script>
 
-</td>
-</tr>
-</table>
-
       
 </div>
 <footer>
-    <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
+    <p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
 </footer>
 
 <!-- 回到顶部按钮 -->

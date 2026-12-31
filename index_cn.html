@@ -18,8 +18,7 @@
     
     <!-- 关键CSS预加载 -->
     <link rel="preload" href="css/jemdoc.css" as="style">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css" as="style">
-    
+
     <!-- 图标优化 -->
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
     <title>谭立状</title>
@@ -36,11 +35,12 @@
     <!-- 字体优化 - 使用font-display: swap -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     
     <!-- 非关键CSS延迟加载 -->
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css"></noscript>
+
     
     <!-- 主要CSS -->
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
@@ -50,43 +50,6 @@
     <style>
         /* 内联关键CSS减少阻塞 */
         
-        /* 顶部导航栏样式 */
-        .top-nav {
-            position: relative;
-            width: 100%;
-            height: 30px;
-            background: #fafafa;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .top-nav-content {
-            max-width: 1220px;
-            width: 100%;
-            display: flex;
-            justify-content: flex-end;
-            align-items: center;
-            padding-right: 20px;
-            padding-left: 20px;
-        }
-
-        .top-nav a {
-            color: #333;
-            text-decoration: none;
-            padding: 5px 12px;
-            margin-left: 0px; /* 从4px进一步减少到2px */
-            font-size: 13px;
-            font-weight: 500;
-            border-radius: 4px;
-            transition: all 0.2s ease;
-        }
-
-        .top-nav a:hover {
-            background: rgba(0, 0, 0, 0.05);
-            color: #9b0d31;
-        }
-
         /* 卡片动画 */
         .news-card {
             opacity: 0;
@@ -175,6 +138,35 @@
         .profile.profile-compact .information {
             flex: 1;
             min-width: 0;
+            display: grid;
+            grid-template-columns: 110px minmax(0, 1fr);
+            column-gap: 20px;
+            row-gap: 8px;
+            align-items: center;
+        }
+
+        .profile.profile-compact #tan {
+            display: block;
+            grid-column: 1;
+            grid-row: 1 / span 2;
+        }
+
+        .profile.profile-compact h2 {
+            grid-column: 2;
+            grid-row: 1;
+        }
+
+        .profile.profile-compact .icon-container {
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        .profile-name-desktop {
+            display: inline;
+        }
+
+        .profile-name-mobile {
+            display: none;
         }
 
         @media screen and (min-width: 1301px) {
@@ -290,11 +282,40 @@
             }
 
             .profile.profile-compact .information {
+                grid-template-columns: minmax(0, 1fr);
+                justify-items: center;
+                width: 100%;
                 margin-top: 0;
+                row-gap: 10px;
+                text-align: center;
             }
 
-            .profile.profile-compact .profile-email a,
+            .profile.profile-compact #tan {
+                grid-column: 1;
+                grid-row: 1;
+                justify-self: center;
+            }
+
+            .profile.profile-compact h2 {
+                grid-column: 1;
+                grid-row: 2;
+                width: 100%;
+                margin: 0;
+                text-align: center;
+            }
+
+            .profile-name-desktop {
+                display: none;
+            }
+
+            .profile-name-mobile {
+                display: inline;
+            }
+
             .profile.profile-compact .icon-container {
+                grid-column: 1;
+                grid-row: 3;
+                width: 100%;
                 justify-content: center;
             }
         }
@@ -607,17 +628,14 @@
             .video-badge i {
                 font-size: 0.75em;
             }
-        /* 移动端隐藏顶部导航栏 */
-        @media screen and (max-width: 768px) {
-            .top-nav {
-                display: none;
-            }
         }
     </style>
     <link rel="canonical" href="https://tanlizhuang.cn/index_cn.html">
     <link rel="alternate" hreflang="en" href="https://tanlizhuang.cn/index.html">
     <link rel="alternate" hreflang="zh-CN" href="https://tanlizhuang.cn/index_cn.html">
     <link rel="alternate" hreflang="x-default" href="https://tanlizhuang.cn/index.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
 <body class="index-cn">
     <!-- 顶部导航栏 -->
@@ -634,7 +652,8 @@
         <nav>
             <a href="index_cn.html" class="active">主页</a>
             <a href="teaching_cn.html">教学</a>
-            <a href="projects_cn.html">科研</a>
+            <a href="research_cn.html">科研</a>
+            <a href="engineering_cn.html">工程</a>
             <a href="photos_cn.html">相册</a>
             <a href="index.html" style="font-size: 2em;">
                 <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
@@ -643,9 +662,12 @@
     </header>
     <div class="container">
         <div class="profile profile-compact">
-            <img id="tan" src="./img/tan.jpg" alt="Lizhuang Tan">
             <div class="information">
-                <h2>谭立状<br><span class="profile-name-en">Lizhuang Tan</span></h2>
+                <img id="tan" src="./img/tan.jpg" alt="Lizhuang Tan">
+                <h2>
+                    <span class="profile-name-desktop">谭立状<br><span class="profile-name-en">Lizhuang Tan</span></span>
+                    <span class="profile-name-mobile">谭立状（Lizhuang Tan）</span>
+                </h2>
                 <div class="icon-container">
                     <a href="mailto:johnney_tan@126.com" class="profile-tooltip" data-tooltip="johnney_tan@126.com" aria-label="邮箱"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
                     <a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fa-brands fa-google"></i></a>
@@ -665,7 +687,8 @@
           2022年7月至2026年6月，我在齐鲁工业大学（山东省科学院）山东省计算中心（国家超级计算济南中心）工作，从事超算互联网/山东算网相关研究工作。
           2024年10月至2025年9月，我在浦项科技大学<a href="http://dpnm.postech.ac.kr/~jwkhong/" target="_blank" rel="noopener">洪源基（James Won-Ki Hong）</a>教授的分布式处理及网络管理实验室访问学习，从事网络智能平面研究工作。2021年4月至2022年6月，我在字节跳动公司高速网络团队担任研发实习生，在<a href="https://scholar.google.com/citations?user=8gJcbqYAAAAJ&hl=zh-CN" target="_blank" rel="noopener">江卓</a>博士指导下从事RDMA/RoCE研发工作。<br />
           2022年6月，我从北京交通大学电子信息工程学院移动专用网络国家工程研究中心（原下一代互联网互联设备国家工程实验室）在<a href="http://faculty.bjtu.edu.cn/8131/" target="_blank" rel="noopener">苏伟</a>教授指导下获得信息与通信工程专业工学博士学位。2019年，我通过国家统一法律职业资格考试。2017年6月，我从山东师范大学获得通信工程专业工学学士学位，同时获得法学学士学位。<br />
-          <h3><span class="color-bar"></span>研究概况</h3>
+          </p>
+           <h3><span class="color-bar"></span>研究概况</h3>
           <p>我的研究方向是<a href="https://scholar.google.com/citations?user=knsgQNIAAAAJ" target="_blank" rel="noopener">高速网络测量、测试与管控</a>，主要技术对象包括<a href="https://www.bilibili.com/video/BV1mh411k7rS" target="_blank" rel="noopener">软件定义网络</a>和<a href="https://space.bilibili.com/522278407/channel/collectiondetail?sid=2788892" target="_blank" rel="noopener">数据（智算）中心网络</a>：<br /></p>
         </div>
         <div class="about-detail">
@@ -712,8 +735,9 @@
                   开源模块化QUIC协议开发原型<a style="color: #666;">（CoNEXT Poster，2020）</a>及<a href="https://github.com/lzhtan/OpenQUIC" style="color: #000000;" target="_blank" rel="noopener">OpenQUIC</a>项目，通过标准化拥塞控制、流量控制和加解密组件显著提高QUIC协议可扩展性和兼容性；
                   提出QUIC主动连接迁移机制<a style="color: #666;">（IJNM封面论文，2025; MobiQuitous，2020）</a>，将连接管理与网络垂直/水平切换分离，基于多臂老虎机探索利用网络链路质量，利用冗余接入和自适应迁移提升传输可靠性和性能，并提交IETF草案；
                   提出多路径传输场景下MPDTP块调度机制<a style="color: #666;">（NaNA最佳论文奖，2021）</a>，结合多路径延迟、吞吐和块截止时间特性，有效提升传输效率；
-                  提出面向机器视频传输场景的新度量指标语义信息年龄AOS<a style="color: #666;">（IWCMC最佳论文奖，2026）</a>，结合语义信息年龄和传输块大小，有效提升推理效率。</p>
-                  （3）<b>超算互联网/山东算网</b>：出版专著《网络操作系统SONiC: 原理、技术与实践》；设计基于软件定义广域网的超算互联网组网架构，起草《智能计算 超算互联网 组网技术要求》国家标准。
+                  提出面向机器视频传输场景的新度量指标语义信息年龄AOS<a style="color: #666;">（IWCMC最佳论文奖，2026）</a>，结合语义信息年龄和传输块大小，有效提升推理效率。
+                   <br>
+                   （3）<b>超算互联网/山东算网</b>：出版专著《网络操作系统SONiC: 原理、技术与实践》；设计基于软件定义广域网的超算互联网组网架构，起草《智能计算 超算互联网 组网技术要求》国家标准。
                   </p>
             </div>
         </div>
@@ -791,7 +815,6 @@
                     <div class="card-content">
                         <span class="news-date">06/2026</span>
                         <p>我们在《电信科学》组织“<a href="https://mp.weixin.qq.com/s/0IsMKt8nsgUcxB80rgM1BQ" target="_blank" rel="noopener">空天地一体化弹性网络</a>”专刊，截稿时间为2027年3月31日，欢迎赐稿。</p>
-                        <img src="https://founder-rc-product.oss-cn-zhangjiakou.aliyuncs.com/upload/2026-04-22/106GH5I2KFJ3Z1547865.png?response-content-type=image%2Fjpeg" class="card-image" alt="空天地一体化弹性网络">
                     </div>
                 </div>
                 <div class="card">
@@ -961,9 +984,9 @@
     <footer>
         <div style="text-align: center; margin-bottom: 10px;">
             <a href="http://www.freevisitorcounters.com">Counter</a>
-            <script type="text/javascript" src="https://www.freevisitorcounters.com/auth.php?id=b0aa05a84c16ede6db2f0249c8cdb64557b73a17"></script>
-            <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1612737/t/2"></script>
+
         </div>
+        <p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
         <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
     </footer>
     
@@ -1048,7 +1071,7 @@
             document.body.classList.add('loaded');
             
             // 预加载下一页面资源（可选）
-            const nextPageUrls = ['projects_cn.html'];
+            const nextPageUrls = ['research_cn.html'];
             nextPageUrls.forEach(url => {
                 const link = document.createElement('link');
                 link.rel = 'prefetch';
@@ -1103,5 +1126,22 @@
             });
         });
     </script>
-</body>
+<!-- Visitor counters are loaded after the page is interactive. -->
+    <script>
+        window.addEventListener('load', function () {
+            var sources = ['https://www.freevisitorcounters.com/auth.php?id=b0aa05a84c16ede6db2f0249c8cdb64557b73a17', 'https://www.freevisitorcounters.com/en/home/counter/1612737/t/2'];
+            var loadCounters = function () {
+                sources.forEach(function (src) {
+                    var script = document.createElement('script');
+                    script.async = true;
+                    script.src = src;
+                    document.body.appendChild(script);
+                });
+            };
+            if ('requestIdleCallback' in window) requestIdleCallback(loadCounters, { timeout: 3000 });
+            else setTimeout(loadCounters, 1200);
+        });
+    </script>
+
+    </body>
 </html>

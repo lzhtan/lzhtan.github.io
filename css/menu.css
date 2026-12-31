@@ -1,0 +1,207 @@
+/* Shared menu metrics for Chinese and English pages. */
+.top-nav,
+.en-site .top-nav,
+html[lang="zh-CN"] .top-nav {
+    position: relative !important;
+    z-index: 60;
+    width: 100%;
+    height: 24px !important;
+    min-height: 24px !important;
+    box-sizing: border-box;
+    background: #fafafa;
+    border-bottom: 0;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-nav-content,
+.en-site .top-nav-content,
+html[lang="zh-CN"] .top-nav-content {
+    width: 100%;
+    max-width: none;
+    height: 24px;
+    padding: 0 max(20px, calc((100% - 1200px) / 2));
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1px;
+}
+
+.top-nav a,
+.en-site .top-nav a,
+html[lang="zh-CN"] .top-nav a {
+    display: inline-flex;
+    align-items: center;
+    height: 20px;
+    padding: 0 3px;
+    border-radius: 4px;
+    color: #888;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    text-decoration: none;
+}
+
+.top-nav a:hover,
+.top-nav a:focus-visible,
+.en-site .top-nav a:hover,
+.en-site .top-nav a:focus-visible,
+html[lang="zh-CN"] .top-nav a:hover,
+html[lang="zh-CN"] .top-nav a:focus-visible {
+    color: #9b0d31;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+header,
+.en-site header,
+html[lang="zh-CN"] header {
+    width: 100%;
+    max-width: none;
+    height: 44px !important;
+    min-height: 44px !important;
+    margin: 0 auto !important;
+    padding: 0 max(20px, calc((100% - 1200px) / 2)) !important;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    background: #fafafa;
+    border-bottom: 1px solid #eaeaea;
+}
+
+body.index-cn header {
+    margin-top: 0 !important;
+}
+
+header h1,
+.en-site header h1,
+html[lang="zh-CN"] header h1 {
+    min-width: 0;
+    margin: 0 !important;
+}
+
+header h1 a,
+.en-site header h1 a,
+html[lang="zh-CN"] header h1 a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #9b0d31;
+    font-size: 0.6em;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+header nav,
+.en-site .primary-nav,
+html[lang="zh-CN"] header nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0;
+    width: auto;
+    margin: 0 !important;
+    font-size: 0.95em;
+    line-height: 1;
+}
+
+header nav > a,
+.en-site .primary-nav > a,
+html[lang="zh-CN"] header nav > a {
+    display: inline-flex;
+    align-items: center;
+    height: 24px;
+    margin: 0 10px !important;
+    padding: 0 !important;
+    color: #333;
+    font-size: 1em;
+    line-height: 24px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+header nav > a:hover,
+header nav > a:focus-visible,
+.en-site .primary-nav > a:hover,
+.en-site .primary-nav > a:focus-visible,
+html[lang="zh-CN"] header nav > a:hover,
+html[lang="zh-CN"] header nav > a:focus-visible {
+    color: #9b0d31;
+    background: transparent;
+}
+
+header nav > a.active,
+.en-site .primary-nav > a.active,
+html[lang="zh-CN"] header nav > a.active {
+    color: #9b0d31;
+    font-weight: 700;
+}
+
+header nav > a.language-switch,
+.en-site .language-switch,
+html[lang="zh-CN"] header nav > a[style*="font-size"] {
+    width: auto;
+    height: 24px;
+    margin: 0 10px !important;
+    padding: 0 !important;
+    font-size: 2em !important;
+    line-height: 24px;
+}
+
+.language-icon,
+.en-site .language-icon,
+html[lang="zh-CN"] .language-icon {
+    width: 24px !important;
+    height: 24px !important;
+    padding: 0 !important;
+}
+
+@media (max-width: 1300px) {
+    header,
+    .en-site header,
+    html[lang="zh-CN"] header {
+        height: 32px !important;
+        min-height: 32px !important;
+        padding: 8px 16px 4px !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+    }
+
+    header h1,
+    .en-site header h1,
+    html[lang="zh-CN"] header h1 {
+        display: none !important;
+    }
+
+    header nav,
+    .en-site .primary-nav,
+    html[lang="zh-CN"] header nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header nav > a,
+    .en-site .primary-nav > a,
+    html[lang="zh-CN"] header nav > a {
+        margin: 0 4px !important;
+    }
+
+    header nav > a.language-switch,
+    .en-site .language-switch,
+    html[lang="zh-CN"] header nav > a[style*="font-size"] {
+        margin: 0 4px !important;
+    }
+
+    .top-nav,
+    .en-site .top-nav,
+    html[lang="zh-CN"] .top-nav {
+        display: flex !important;
+    }
+}

@@ -8,8 +8,11 @@
     <meta name="author" content="Lizhuang Tan"/>
     <link rel="icon" href="img/logo.ico" type="image/x-icon">
     <title>谭立状</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap"></noscript>
     <link rel="stylesheet" href="css/jemdoc.css" type="text/css" />
     <link rel="stylesheet" href="css/papers-cn.css" type="text/css" />
     <link rel="preload" href="img/tan.jpg" as="image">
@@ -22,7 +25,7 @@
     
     <!-- 关键CSS预加载 -->
     <link rel="preload" href="css/jemdoc.css" as="style">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css" as="style">
+
     <style>
     
     .projects-grid {
@@ -348,15 +351,25 @@
     }
     
     </style>
-    <link rel="canonical" href="https://tanlizhuang.cn/projects_cn.html">
+    <link rel="canonical" href="https://tanlizhuang.cn/research_cn.html">
+    <link rel="stylesheet" href="css/menu.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
 </head>
 <body>
+    <nav class="top-nav" aria-label="顶部导航">
+        <div class="top-nav-content">
+            <a href="https://calendar.google.com">日程</a>
+            <a href="okr.html">OKR</a>
+            <a href="link.html">链接</a>
+        </div>
+    </nav>
     <header>
         <h1><a href="index_cn.html"><span class="name-color"><img id="tan_logo" src="./img/tan.jpg" alt="Lizhuang Tan"><span class="site-name-text">谭立状 (Lizhuang Tan)</span></span></a></h1>
         <nav>
           <a href="index_cn.html">主页</a>
               <a href="teaching_cn.html">教学</a>
-              <a href="projects_cn.html" class="active">科研</a>
+              <a href="research_cn.html" class="active">科研</a>
+              <a href="engineering_cn.html">工程</a>
           <a href="photos_cn.html">相册</a>
           <a href="index.html" style="font-size: 2em;">
               <img src="img/language-solid.svg" alt="Language Icon" class="language-icon">
@@ -777,7 +790,7 @@
     </div>
 </div>
 
-<h3><span class="color-bar"></span>硬件设施</h3>
+<h3 id="hardware"><span class="color-bar"></span>硬件设施</h3>
 
 <div class="projects-grid">
     <!-- 硬件1：浪潮服务器 -->
@@ -1800,7 +1813,8 @@
 </div>
 
 <footer>
-    <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
+    <p class="ai-credit">本网站借助 ChatGPT、Claude、Step、Qwen 等 AI 模型构建。</p>
+        <p>Copyright &copy; 2022 - New Era. By Lizhuang Tan</p>
 </footer>
 
 <!-- 回到顶部按钮 -->
